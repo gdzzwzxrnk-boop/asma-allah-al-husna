@@ -1,0 +1,3497 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asma Allah al-Husna — The 99 Names of Allah</title>
+
+  <!-- Google Fonts: Scheherazade New & Amiri (weight 400 ONLY for refined, slender Arabic), Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Scheherazade+New:wght@400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* =====================================================================
+       PRONOUNCED, IMMERSIVE THEME VARIABLES
+       ===================================================================== */
+    :root,
+    [data-theme="emerald"] {
+      --bg-primary: #F2E6CE;
+      --bg-gradient: linear-gradient(155deg, #F5EBD6 0%, #EBD8B5 52%, #E2CA9D 100%);
+      --bg-secondary: #E6D4B2;
+      --bg-card: rgba(255, 250, 240, 0.94);
+      --bg-card-front: linear-gradient(155deg, #FFFBF2 0%, #F4E6C8 100%);
+      --bg-card-back: linear-gradient(145deg, #064E3B 0%, #047857 55%, #065F46 100%);
+      --header-bg: linear-gradient(90deg, rgba(6, 78, 59, 0.97) 0%, rgba(4, 120, 87, 0.95) 100%);
+      --header-text: #FDF8EC;
+      --header-muted: rgba(253, 248, 236, 0.8);
+      --text-primary: #0B2E23;
+      --text-secondary: #2F5749;
+      --text-on-primary: #FDF8EC;
+      --primary: #064E3B;
+      --primary-hover: #047857;
+      --accent: #C99A2E;
+      --accent-soft: #E6B84C;
+      --accent-bg: rgba(201, 154, 46, 0.22);
+      --border-color: rgba(201, 154, 46, 0.65);
+      --border-subtle: rgba(6, 78, 59, 0.18);
+      --shadow-card: 0 22px 50px -14px rgba(6, 78, 59, 0.25), 0 0 0 1px rgba(201, 154, 46, 0.35), 0 6px 20px -6px rgba(201, 154, 46, 0.32);
+      --cinema-bg: radial-gradient(circle at 50% 35%, #047857 0%, #064E3B 55%, #022C22 100%);
+      --cinema-glow: rgba(230, 184, 76, 0.45);
+      --medallion-bg: radial-gradient(circle, rgba(230, 184, 76, 0.28) 0%, rgba(6, 78, 59, 0.08) 70%);
+      --pattern-opacity: 0.075;
+    }
+
+    [data-theme="ocean"] {
+      --bg-primary: #D8F0FF;
+      --bg-gradient: linear-gradient(155deg, #E2F4FF 0%, #C6E9FF 52%, #A6DCFC 100%);
+      --bg-secondary: #BCE3FA;
+      --bg-card: rgba(244, 251, 255, 0.92);
+      --bg-card-front: linear-gradient(155deg, #F5FBFF 0%, #D9F0FF 100%);
+      --bg-card-back: linear-gradient(145deg, #0C4A6E 0%, #0369A1 55%, #0284C7 100%);
+      --header-bg: linear-gradient(90deg, rgba(12, 74, 110, 0.97) 0%, rgba(3, 105, 161, 0.95) 100%);
+      --header-text: #F0F9FF;
+      --header-muted: rgba(240, 249, 255, 0.82);
+      --text-primary: #082F49;
+      --text-secondary: #1E5475;
+      --text-on-primary: #F0F9FF;
+      --primary: #0369A1;
+      --primary-hover: #0284C7;
+      --accent: #0284C7;
+      --accent-soft: #38BDF8;
+      --accent-bg: rgba(56, 189, 248, 0.24);
+      --border-color: rgba(2, 132, 199, 0.48);
+      --border-subtle: rgba(12, 74, 110, 0.16);
+      --shadow-card: 0 22px 50px -14px rgba(12, 74, 110, 0.26), 0 0 0 1px rgba(56, 189, 248, 0.35), 0 6px 22px -6px rgba(56, 189, 248, 0.36);
+      --cinema-bg: radial-gradient(circle at 50% 35%, #0284C7 0%, #0369A1 52%, #082F49 100%);
+      --cinema-glow: rgba(56, 189, 248, 0.5);
+      --medallion-bg: radial-gradient(circle, rgba(56, 189, 248, 0.3) 0%, rgba(3, 105, 161, 0.08) 70%);
+      --pattern-opacity: 0.07;
+    }
+
+    [data-theme="pink"] {
+      --bg-primary: #FCE4F1;
+      --bg-gradient: linear-gradient(155deg, #FDE8F3 0%, #FAD0E6 52%, #F5B8D9 100%);
+      --bg-secondary: #F6C3DF;
+      --bg-card: rgba(255, 246, 251, 0.93);
+      --bg-card-front: linear-gradient(155deg, #FFF5FA 0%, #FCD6EA 100%);
+      --bg-card-back: linear-gradient(145deg, #9D174D 0%, #BE185D 50%, #DB2777 100%);
+      --header-bg: linear-gradient(90deg, rgba(157, 23, 77, 0.97) 0%, rgba(219, 39, 119, 0.95) 100%);
+      --header-text: #FFF5FA;
+      --header-muted: rgba(255, 245, 250, 0.84);
+      --text-primary: #500724;
+      --text-secondary: #831843;
+      --text-on-primary: #FFF5FA;
+      --primary: #BE185D;
+      --primary-hover: #DB2777;
+      --accent: #EC4899;
+      --accent-soft: #F472B6;
+      --accent-bg: rgba(236, 72, 153, 0.22);
+      --border-color: rgba(219, 39, 119, 0.5);
+      --border-subtle: rgba(157, 23, 77, 0.16);
+      --shadow-card: 0 22px 50px -14px rgba(157, 23, 77, 0.26), 0 0 0 1px rgba(244, 114, 182, 0.4), 0 6px 22px -6px rgba(236, 72, 153, 0.35);
+      --cinema-bg: radial-gradient(circle at 50% 35%, #DB2777 0%, #9D174D 55%, #500724 100%);
+      --cinema-glow: rgba(244, 114, 182, 0.52);
+      --medallion-bg: radial-gradient(circle, rgba(244, 114, 182, 0.32) 0%, rgba(190, 24, 93, 0.08) 70%);
+      --pattern-opacity: 0.07;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      background-image: var(--bg-gradient);
+      background-attachment: fixed;
+      color: var(--text-primary);
+      transition: background 0.45s ease, color 0.45s ease;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* =====================================================================
+       REFINED, SLENDER ARABIC TYPOGRAPHY WITH GENEROUS HARAKAT CLEARANCE
+       ===================================================================== */
+    .font-arabic {
+      font-family: 'Scheherazade New', 'Amiri', serif;
+      font-weight: 400 !important;
+      font-synthesis: none;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      direction: rtl;
+      unicode-bidi: isolate;
+      line-height: 2.2;
+      padding-block: 0.35em 0.45em;
+      overflow: visible;
+      display: inline-block;
+    }
+
+    .font-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Subtle Islamic Geometric Background Pattern */
+    .islamic-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: var(--pattern-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23000000' stroke-width='1.1'%3E%3Cpath d='M40 4 L49 31 L76 40 L49 49 L40 76 L31 49 L4 40 L31 31 Z'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3Ccircle cx='40' cy='40' r='10'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 80px 80px;
+    }
+
+    /* Theme-aware utility classes */
+    .theme-header {
+      background: var(--header-bg);
+      color: var(--header-text);
+      border-bottom: 2px solid var(--accent-soft);
+      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.25);
+    }
+
+    .theme-surface {
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--border-color);
+      box-shadow: var(--shadow-card);
+      backdrop-filter: blur(10px);
+      transition: background-color 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .theme-secondary-bg {
+      background-color: var(--bg-secondary);
+      transition: background-color 0.4s ease;
+    }
+
+    .theme-btn-primary {
+      background-color: var(--primary);
+      color: var(--text-on-primary);
+      border: 1px solid var(--accent-soft);
+      transition: all 0.25s ease;
+    }
+    .theme-btn-primary:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px -6px var(--cinema-glow);
+    }
+
+    .theme-btn-outline {
+      background-color: var(--bg-card);
+      color: var(--text-primary);
+      border: 1.5px solid var(--border-color);
+      transition: all 0.25s ease;
+    }
+    .theme-btn-outline:hover {
+      background-color: var(--accent-bg);
+      border-color: var(--accent);
+    }
+
+    .theme-text-muted { color: var(--text-secondary); }
+    .theme-accent-text { color: var(--accent); }
+    .theme-primary-text { color: var(--primary); }
+
+    .theme-pill-active {
+      background-color: var(--primary);
+      color: var(--text-on-primary);
+      border: 1px solid var(--accent-soft);
+      box-shadow: 0 4px 14px -2px rgba(0, 0, 0, 0.22);
+    }
+
+    .theme-switch-btn.active {
+      background-color: rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+    }
+
+    /* Header Nav Tabs */
+    .header-nav-tab {
+      color: var(--header-muted);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.08);
+      transition: all 0.22s ease;
+    }
+    .header-nav-tab:hover {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+    }
+    .header-nav-tab.active {
+      background: var(--accent-soft);
+      color: #111827;
+      border-color: #ffffff;
+      box-shadow: 0 4px 14px -2px rgba(0, 0, 0, 0.25);
+    }
+
+    /* =====================================================================
+       WELCOME THEME PICKER OVERLAY
+       ===================================================================== */
+    #theme-welcome-overlay {
+      transition: opacity 0.5s ease, visibility 0.5s ease;
+    }
+    #theme-welcome-overlay.hidden-overlay {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .welcome-theme-card {
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+    }
+    .welcome-theme-card:hover {
+      transform: translateY(-8px) scale(1.015);
+    }
+
+    /* =====================================================================
+       3D STACKED DECK & FLIP FLASHCARD ANIMATIONS
+       ===================================================================== */
+    .deck-stage {
+      position: relative;
+      width: 100%;
+      max-width: 660px;
+      margin: 0 auto;
+      padding-bottom: 18px;
+    }
+
+    .deck-under-card {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      width: 100%;
+      height: calc(100% - 18px);
+      border-radius: 1.75rem;
+      background: var(--bg-card-front);
+      border: 2px solid var(--border-color);
+      pointer-events: none;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+    .deck-under-1 {
+      transform: translateX(-50%) translateY(10px) scale(0.96);
+      opacity: 0.72;
+      z-index: 1;
+    }
+    .deck-under-2 {
+      transform: translateX(-50%) translateY(20px) scale(0.92);
+      opacity: 0.42;
+      z-index: 0;
+    }
+
+    .flashcard-scene {
+      position: relative;
+      z-index: 5;
+      perspective: 1400px;
+      width: 100%;
+      min-height: 470px;
+      height: 470px;
+      margin: 0 auto;
+      touch-action: pan-y;
+    }
+
+    @media (max-width: 640px) {
+      .flashcard-scene {
+        min-height: 510px;
+        height: 510px;
+      }
+    }
+
+    .flashcard-motion {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      will-change: transform, opacity;
+    }
+
+    @keyframes slideOutLeft {
+      0% { transform: translateX(0) rotate(0deg) scale(1); opacity: 1; }
+      100% { transform: translateX(-115%) rotate(-10deg) scale(0.92); opacity: 0; }
+    }
+    @keyframes slideInRight {
+      0% { transform: translateX(85%) rotate(7deg) scale(0.94); opacity: 0; }
+      100% { transform: translateX(0) rotate(0deg) scale(1); opacity: 1; }
+    }
+    @keyframes slideOutRight {
+      0% { transform: translateX(0) rotate(0deg) scale(1); opacity: 1; }
+      100% { transform: translateX(115%) rotate(10deg) scale(0.92); opacity: 0; }
+    }
+    @keyframes slideInLeft {
+      0% { transform: translateX(-85%) rotate(-7deg) scale(0.94); opacity: 0; }
+      100% { transform: translateX(0) rotate(0deg) scale(1); opacity: 1; }
+    }
+
+    .anim-out-left { animation: slideOutLeft 0.3s cubic-bezier(0.4, 0, 0.2, 1) forwards; }
+    .anim-in-right { animation: slideInRight 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .anim-out-right { animation: slideOutRight 0.3s cubic-bezier(0.4, 0, 0.2, 1) forwards; }
+    .anim-in-left { animation: slideInLeft 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    @keyframes stampPop {
+      0% { opacity: 0; transform: translate(-50%, -50%) scale(1.6) rotate(-14deg); }
+      45% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(-10deg); }
+      100% { opacity: 0; transform: translate(-50%, -50%) scale(0.95) rotate(-10deg); }
+    }
+    .card-stamp {
+      position: absolute;
+      top: 48%;
+      left: 50%;
+      z-index: 30;
+      pointer-events: none;
+      opacity: 0;
+      padding: 0.65rem 1.4rem;
+      border-radius: 1rem;
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border: 3px solid currentColor;
+      backdrop-filter: blur(6px);
+      white-space: nowrap;
+    }
+    .card-stamp.show-stamp {
+      animation: stampPop 0.65s ease forwards;
+    }
+
+    @keyframes countPop {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.3); }
+      100% { transform: scale(1); }
+    }
+    .pop-count {
+      display: inline-block;
+      animation: countPop 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .flashcard-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+
+    .flashcard-inner.no-transition {
+      transition: none !important;
+    }
+
+    .flashcard-inner.is-flipped {
+      transform: rotateY(180deg);
+    }
+
+    .flashcard-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 1.75rem;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.75rem 2rem;
+    }
+
+    @media (max-width: 640px) {
+      .flashcard-face {
+        padding: 1.35rem 1.35rem;
+      }
+    }
+
+    .flashcard-front {
+      background: var(--bg-card-front);
+      border: 2.5px solid var(--border-color);
+      box-shadow: var(--shadow-card);
+    }
+
+    .flashcard-back {
+      background: var(--bg-card-back);
+      color: var(--text-on-primary);
+      border: 2.5px solid var(--accent-soft);
+      box-shadow: var(--shadow-card);
+      transform: rotateY(180deg);
+    }
+
+    .number-medallion {
+      position: relative;
+      width: 196px;
+      height: 196px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9999px;
+      background: var(--medallion-bg);
+      box-shadow: 0 0 40px var(--cinema-glow);
+    }
+
+    .corner-ornament {
+      position: absolute;
+      width: 54px;
+      height: 54px;
+      opacity: 0.38;
+      pointer-events: none;
+    }
+    .corner-tl { top: 12px; left: 12px; }
+    .corner-tr { top: 12px; right: 12px; transform: scaleX(-1); }
+    .corner-bl { bottom: 12px; left: 12px; transform: scaleY(-1); }
+    .corner-br { bottom: 12px; right: 12px; transform: scale(-1); }
+
+    /* =====================================================================
+       CINEMATIC VISUAL PLAYER & VOICE TEST ANIMATIONS
+       ===================================================================== */
+    .cinema-stage {
+      background: var(--cinema-bg);
+      box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.38), 0 0 0 2px var(--accent-soft), 0 0 45px var(--cinema-glow);
+      transition: background 0.6s ease, box-shadow 0.6s ease;
+    }
+
+    @keyframes cinemaFadeUp {
+      0% { opacity: 0; transform: translateY(18px) scale(0.96); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .cinema-animate {
+      animation: cinemaFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes voicePopIn {
+      0% { opacity: 0; transform: translateY(14px) scale(0.9); }
+      70% { opacity: 1; transform: translateY(-2px) scale(1.02); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .voice-card-pop {
+      animation: voicePopIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes micPulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.55); }
+      70% { box-shadow: 0 0 0 18px rgba(225, 29, 72, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0); }
+    }
+
+    .mic-recording-pulse {
+      animation: micPulseRing 1.5s infinite;
+    }
+
+    .viz-bar {
+      transition: height 0.08s ease;
+    }
+
+    input[type="range"] {
+      accent-color: var(--accent-soft);
+    }
+
+    #toast {
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-200/40">
+  <!-- Subtle Islamic Geometric Background -->
+  <div class="islamic-bg" aria-hidden="true"></div>
+
+  <!-- =====================================================================
+       WELCOME THEME PICKER OVERLAY (SHOWN ON FIRST VISIT)
+       ===================================================================== -->
+  <div id="theme-welcome-overlay" class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto" style="background: radial-gradient(circle at 50% 20%, rgba(15, 23, 42, 0.92), rgba(2, 6, 23, 0.97)); backdrop-filter: blur(14px);">
+    <div class="w-full max-w-5xl my-auto py-6 space-y-8 text-center">
+      <div class="space-y-4 text-white">
+        <div class="font-arabic text-4xl sm:text-5xl text-amber-300 drop-shadow">أَسْمَاءُ اللَّهِ الْحُسْنَى</div>
+        <h1 class="font-display text-4xl sm:text-5xl font-bold tracking-tight">Asma Allah al-Husna</h1>
+        <p class="text-sm sm:text-base text-slate-300 max-w-xl mx-auto">
+          Welcome! Choose your color theme to personalize your flashcards, visual recitation player, and live voice test.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 text-left">
+        <!-- 1. Emerald & Gold -->
+        <button onclick="selectWelcomeTheme('emerald')" onmouseenter="previewTheme('emerald')" class="welcome-theme-card rounded-3xl p-5 flex flex-col justify-between gap-4 border-2 text-left focus:outline-none" style="background: linear-gradient(155deg, #F5EBD6 0%, #E5D1A8 100%); border-color: #C99A2E; box-shadow: 0 20px 45px -12px rgba(201, 154, 46, 0.45);">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-2xl font-bold" style="color: #064E3B;">Emerald &amp; Gold</span>
+              <div class="flex items-center gap-1">
+                <span class="w-4 h-4 rounded-full border border-white/70" style="background: #F2E6CE;"></span>
+                <span class="w-4 h-4 rounded-full border border-white/70" style="background: #064E3B;"></span>
+                <span class="w-4 h-4 rounded-full border border-white/70" style="background: #C99A2E;"></span>
+              </div>
+            </div>
+            <div class="rounded-2xl p-5 text-center border flex flex-col items-center gap-3" style="background: linear-gradient(145deg, #064E3B, #047857); border-color: #E6B84C; color: #FDF8EC;">
+              <div class="text-[11px] uppercase tracking-widest opacity-80">Name #1</div>
+              <div class="font-arabic text-4xl text-amber-300">الرَّحْمَٰنُ</div>
+              <div class="text-xs font-semibold">Warm Beige • Royal Emerald • Gold</div>
+            </div>
+          </div>
+          <div class="w-full py-2.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider" style="background: #064E3B; color: #FDF8EC; border: 1px solid #E6B84C;">
+            Choose Emerald &amp; Gold →
+          </div>
+        </button>
+
+        <!-- 2. Ocean Blue -->
+        <button onclick="selectWelcomeTheme('ocean')" onmouseenter="previewTheme('ocean')" class="welcome-theme-card rounded-3xl p-5 flex flex-col justify-between gap-4 border-2 text-left focus:outline-none" style="background: linear-gradient(155deg, #E2F4FF 0%, #BAE6FD 100%); border-color: #0284C7; box-shadow: 0 20px 45px -12px rgba(56, 189, 248, 0.45);">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-2xl font-bold" style="color: #0C4A6E;">Ocean Blue</span>
+              <div class="flex items-center gap-1">
+                <span class="w-4 h-4 rounded-full border border-white/70" style="background: #D8F0FF;"></span>
+                <span class="w-4 h-4 rounded-full border border-white/70" style="background: #0369A1;"></span>
+                <span class="w-4 h-4 rounded-full border border-white/70" style="background: #38BDF8;"></span>
+              </div>
+            </div>
+            <div class="rounded-2xl p-5 text-center border flex flex-col items-center gap-3" style="background: linear-gradient(145deg, #0C4A6E, #0284C7); border-color: #38BDF8; color: #F0F9FF;">
+              <div class="text-[11px] uppercase tracking-widest opacity-80">Name #1</div>
+              <div class="font-arabic text-4xl text-sky-200">الرَّحْمَٰنُ</div>
+              <div class="text-xs font-semibold">Sky Blue • Deep Ocean • Aqua</div>
+            </div>
+          </div>
+          <div class="w-full py-2.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider" style="background: #0369A1; color: #F0F9FF; border: 1px solid #38BDF8;">
+            Choose Ocean Blue →
+          </div>
+        </button>
+
+        <!-- 3. Pink -->
+        <button onclick="selectWelcomeTheme('pink')" onmouseenter="previewTheme('pink')" class="welcome-theme-card rounded-3xl p-5 flex flex-col justify-between gap-4 border-2 text-left focus:outline-none" style="background: linear-gradient(155deg, #FDE8F3 0%, #F5B8D9 100%); border-color: #DB2777; box-shadow: 0 20px 45px -12px rgba(236, 72, 153, 0.48);">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-display text-2xl font-bold" style="color: #9D174D;">Pink</span>
+              <div class="flex items-center gap-1">
+                <span class="w-4 h-4 rounded-full border border-white/70" style="background: #FCE4F1;"></span>
+                <span class="w-4 h-4 rounded-full border border-white/70" style="background: #BE185D;"></span>
+                <span class="w-4 h-4 rounded-full border border-white/70" style="background: #F472B6;"></span>
+              </div>
+            </div>
+            <div class="rounded-2xl p-5 text-center border flex flex-col items-center gap-3" style="background: linear-gradient(145deg, #9D174D, #DB2777); border-color: #F472B6; color: #FFF5FA;">
+              <div class="text-[11px] uppercase tracking-widest opacity-80">Name #1</div>
+              <div class="font-arabic text-4xl text-pink-200">الرَّحْمَٰنُ</div>
+              <div class="text-xs font-semibold">Blush Petal • Berry Rose • Pink</div>
+            </div>
+          </div>
+          <div class="w-full py-2.5 rounded-xl text-center text-xs font-bold uppercase tracking-wider" style="background: #BE185D; color: #FFF5FA; border: 1px solid #F472B6;">
+            Choose Pink →
+          </div>
+        </button>
+      </div>
+
+      <p class="text-xs text-slate-400">You can switch themes anytime from the top navigation bar.</p>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       PRACTICE RANGE SELECTOR MODAL ("WHICH NAMES DO YOU WANT TO PRACTICE?")
+       ===================================================================== -->
+  <div id="practice-range-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 sm:p-6 overflow-y-auto" style="background: rgba(2, 6, 23, 0.72); backdrop-filter: blur(10px);">
+    <div class="theme-surface w-full max-w-2xl rounded-3xl p-5 sm:p-7 space-y-5 my-auto relative">
+      <div class="text-center space-y-1.5">
+        <div class="font-arabic text-3xl sm:text-4xl theme-accent-text" style="line-height: 1.8; padding-block: 0.15em 0.25em;">أَسْمَاءُ اللَّهِ الْحُسْنَى</div>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold theme-primary-text">Which Names Do You Want to Practice?</h2>
+        <p class="text-xs sm:text-sm theme-text-muted max-w-lg mx-auto">
+          Choose a range of names (for example, 1–20) or practice all 99 names.
+        </p>
+      </div>
+
+      <div class="rounded-2xl p-4 theme-secondary-bg border space-y-3" style="border-color: var(--border-color);">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="range-start-input" class="block text-[11px] font-bold uppercase tracking-wider theme-text-muted mb-1">Start Name #</label>
+            <input id="range-start-input" type="number" min="1" max="99" value="1" oninput="updateRangeModalPreview()" onchange="normalizeRangeInputs()" class="w-full px-3.5 py-2.5 rounded-xl text-base font-bold theme-btn-outline focus:outline-none text-center" />
+          </div>
+          <div>
+            <label for="range-end-input" class="block text-[11px] font-bold uppercase tracking-wider theme-text-muted mb-1">End Name #</label>
+            <input id="range-end-input" type="number" min="1" max="99" value="20" oninput="updateRangeModalPreview()" onchange="normalizeRangeInputs()" class="w-full px-3.5 py-2.5 rounded-xl text-base font-bold theme-btn-outline focus:outline-none text-center" />
+          </div>
+        </div>
+
+        <div id="range-modal-preview" class="rounded-xl p-3 text-center border text-xs sm:text-sm font-semibold theme-primary-text" style="background: var(--bg-card); border-color: var(--border-subtle);">
+          #1 Ar-Rahman — #20 Al-Qabid (20 names)
+        </div>
+      </div>
+
+      <div class="space-y-2">
+        <div class="text-[11px] font-bold uppercase tracking-wider theme-text-muted">Quick Presets</div>
+        <div class="grid grid-cols-3 sm:grid-cols-5 gap-2">
+          <button onclick="selectRangePreset(1, 10)" data-preset="1-10" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">1–10</button>
+          <button onclick="selectRangePreset(1, 20)" data-preset="1-20" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">1–20</button>
+          <button onclick="selectRangePreset(21, 40)" data-preset="21-40" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">21–40</button>
+          <button onclick="selectRangePreset(41, 60)" data-preset="41-60" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">41–60</button>
+          <button onclick="selectRangePreset(61, 80)" data-preset="61-80" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">61–80</button>
+          <button onclick="selectRangePreset(81, 99)" data-preset="81-99" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">81–99</button>
+          <button onclick="selectRangePreset(1, 33)" data-preset="1-33" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">1–33</button>
+          <button onclick="selectRangePreset(34, 66)" data-preset="34-66" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">34–66</button>
+          <button onclick="selectRangePreset(67, 99)" data-preset="67-99" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">67–99</button>
+          <button onclick="selectRangePreset(1, 99)" data-preset="1-99" class="range-preset-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">All 1–99</button>
+        </div>
+
+        <button id="btn-modal-wrong-only" onclick="startWrongOnlyPractice()" class="hidden w-full py-2.5 px-4 rounded-xl text-xs sm:text-sm font-bold border border-rose-500/45 bg-rose-500/10 text-rose-800 hover:bg-rose-500/20 transition-all flex items-center justify-center gap-2">
+          <span>✗</span>
+          <span>Wrong / Practice Only (<span id="modal-wrong-count">0</span> cards)</span>
+        </button>
+      </div>
+
+      <label class="flex items-center gap-2.5 text-xs sm:text-sm font-medium theme-text-muted cursor-pointer select-none">
+        <input id="ask-range-checkbox" type="checkbox" checked onchange="toggleAskRangePref(this.checked)" class="w-4 h-4 rounded accent-emerald-700 cursor-pointer" />
+        <span>Ask me each time I open Flashcards</span>
+      </label>
+
+      <div class="flex flex-col sm:flex-row items-center gap-2.5 pt-1">
+        <button id="btn-start-practice-range" onclick="applyPracticeRangeFromModal()" class="w-full sm:flex-1 theme-btn-primary py-3.5 px-5 rounded-2xl text-sm font-bold shadow-lg">
+          Start Practicing (#1–#20)
+        </button>
+        <button id="btn-keep-current-range" onclick="closePracticeRangeModal()" class="w-full sm:w-auto theme-btn-outline py-3.5 px-5 rounded-2xl text-sm font-semibold">
+          Practice All 99
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Message Box (Never alert()) -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-3 px-4 py-3 rounded-2xl shadow-xl text-sm font-medium flex items-center gap-2 theme-btn-primary">
+    <span id="toast-text">Notification</span>
+  </div>
+
+  <!-- =====================================================================
+       STICKY TOP NAVIGATION HEADER (EXACTLY 3 TABS)
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 theme-header">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+        <div class="flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-2xl flex items-center justify-center shrink-0 shadow-md border border-white/30 bg-white/15">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z"/>
+                <circle cx="12" cy="12" r="2.5"/>
+              </svg>
+            </div>
+            <div>
+              <div class="flex items-center gap-3 flex-wrap">
+                <h1 class="font-display text-2xl sm:text-3xl font-bold tracking-tight">Asma Allah al-Husna</h1>
+                <span class="font-arabic text-2xl sm:text-3xl" style="color: var(--accent-soft); padding-block: 0.15em 0.25em; line-height: 1.7;">أَسْمَاءُ اللَّهِ الْحُسْنَى</span>
+              </div>
+              <p class="text-xs opacity-80 mt-0.5">Learn, reflect, recite, and memorize the 99 Beautiful Names</p>
+            </div>
+          </div>
+
+          <div class="lg:hidden px-3 py-1.5 rounded-full text-xs font-semibold border border-white/30 bg-white/15 shrink-0">
+            <span class="mastery-count-text">0</span> / 99
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between lg:justify-end gap-2.5 flex-wrap">
+          <div class="inline-flex items-center p-1 rounded-full border border-white/25 bg-black/20" role="group" aria-label="Color Theme Selector">
+            <button onclick="setTheme('emerald')" data-theme-btn="emerald" class="theme-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all text-white/90">
+              <span class="w-3 h-3 rounded-full border border-white/80" style="background: linear-gradient(135deg, #064E3B 50%, #E6B84C 50%);"></span>
+              <span>Emerald &amp; Gold</span>
+            </button>
+            <button onclick="setTheme('ocean')" data-theme-btn="ocean" class="theme-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all text-white/90">
+              <span class="w-3 h-3 rounded-full border border-white/80" style="background: linear-gradient(135deg, #0369A1 50%, #38BDF8 50%);"></span>
+              <span>Ocean Blue</span>
+            </button>
+            <button onclick="setTheme('pink')" data-theme-btn="pink" class="theme-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all text-white/90">
+              <span class="w-3 h-3 rounded-full border border-white/80" style="background: linear-gradient(135deg, #BE185D 50%, #F472B6 50%);"></span>
+              <span>Pink</span>
+            </button>
+          </div>
+
+          <button onclick="openThemePicker()" class="px-3 py-1.5 rounded-full text-xs font-semibold border border-white/30 bg-white/15 hover:bg-white/25 transition-all" title="Open Theme Picker">
+            Themes
+          </button>
+
+          <div class="hidden lg:flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold border border-white/30 bg-white/15">
+            <svg class="w-4 h-4" style="color: var(--accent-soft);" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+            </svg>
+            <span><span class="mastery-count-text">0</span> / 99 Mastered</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Main View Tabs -->
+      <nav class="mt-3.5 flex items-center gap-2 overflow-x-auto pb-1" aria-label="Main Sections">
+        <button onclick="switchTab('flashcards')" data-tab="flashcards" class="nav-tab header-nav-tab active px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap flex items-center gap-2">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 10h10M7 14h6"/></svg>
+          <span>Flashcards</span>
+        </button>
+        <button onclick="switchTab('video')" data-tab="video" class="nav-tab header-nav-tab px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap flex items-center gap-2">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          <span>Watch &amp; Listen</span>
+        </button>
+        <button onclick="switchTab('voice')" data-tab="voice" class="nav-tab header-nav-tab px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap flex items-center gap-2">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+            <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+            <line x1="12" y1="19" x2="12" y2="22"/>
+          </svg>
+          <span>Voice Test</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN CONTENT CONTAINER
+       ===================================================================== -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- ===================================================================
+         TAB 1: INTERACTIVE 3D FLIP FLASHCARDS
+         =================================================================== -->
+    <section id="view-flashcards" class="view-section space-y-6">
+
+      <!-- ACTIVE PRACTICE RANGE BANNER -->
+      <div class="theme-surface rounded-2xl px-4 py-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+        <div class="flex items-center gap-2.5 flex-wrap">
+          <span class="w-8 h-8 rounded-xl flex items-center justify-center theme-pill-active text-xs font-bold shrink-0">✦</span>
+          <div>
+            <div id="active-range-banner-title" class="text-sm font-bold theme-primary-text">Practicing Names #1–#99 (99 cards)</div>
+            <div id="active-range-banner-sub" class="text-[11px] theme-text-muted">Ar-Rahman → As-Sabur</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 flex-wrap">
+          <button onclick="launchVoiceTestWithPracticeRange()" class="px-3.5 py-1.5 rounded-xl text-xs font-bold border border-rose-500/45 bg-rose-500/10 text-rose-800 hover:bg-rose-500/20 transition-all inline-flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+            </svg>
+            <span>Voice Test This Range</span>
+          </button>
+          <button onclick="openPracticeRangeModal()" class="theme-btn-primary px-3.5 py-1.5 rounded-xl text-xs font-bold">
+            Change Range
+          </button>
+          <button id="btn-reset-range-all" onclick="resetPracticeRangeToAll()" class="hidden theme-btn-outline px-3 py-1.5 rounded-xl text-xs font-semibold">
+            All 1–99
+          </button>
+        </div>
+      </div>
+
+      <!-- 3-COLUMN PROGRESS DASHBOARD & CONTROLS -->
+      <div class="theme-surface rounded-3xl p-4 sm:p-5 space-y-4">
+        <div class="grid grid-cols-3 gap-2.5 sm:gap-3.5">
+          <button onclick="setCardFilter('mastered')" class="rounded-2xl p-3 sm:p-4 text-left border transition-all hover:-translate-y-0.5 bg-emerald-500/10 border-emerald-600/35">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-emerald-800">Correct / Mastered</span>
+              <span class="text-emerald-700 font-bold text-sm">✓</span>
+            </div>
+            <div class="mt-1 flex items-baseline gap-1.5">
+              <span id="dash-mastered-count" class="font-display text-3xl sm:text-4xl font-bold text-emerald-800">0</span>
+              <span class="dash-range-total text-xs text-emerald-800/70">/ 99</span>
+            </div>
+          </button>
+
+          <button onclick="setCardFilter('wrong')" class="rounded-2xl p-3 sm:p-4 text-left border transition-all hover:-translate-y-0.5 bg-rose-500/10 border-rose-500/35">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-rose-800">Wrong / Practice</span>
+              <span class="text-rose-700 font-bold text-sm">✗</span>
+            </div>
+            <div class="mt-1 flex items-baseline gap-1.5">
+              <span id="dash-wrong-count" class="font-display text-3xl sm:text-4xl font-bold text-rose-800">0</span>
+              <span class="dash-range-total text-xs text-rose-800/70">/ 99</span>
+            </div>
+          </button>
+
+          <button onclick="setCardFilter('unreviewed')" class="rounded-2xl p-3 sm:p-4 text-left border transition-all hover:-translate-y-0.5 theme-secondary-bg" style="border-color: var(--border-color);">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[10px] sm:text-xs font-bold uppercase tracking-wider theme-text-muted">Unreviewed</span>
+              <span class="theme-text-muted font-bold text-sm">•</span>
+            </div>
+            <div class="mt-1 flex items-baseline gap-1.5">
+              <span id="dash-unreviewed-count" class="font-display text-3xl sm:text-4xl font-bold theme-primary-text">99</span>
+              <span class="dash-range-total text-xs theme-text-muted">/ 99</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="w-full h-2.5 rounded-full overflow-hidden flex theme-secondary-bg border" style="border-color: var(--border-subtle);">
+          <div id="dash-bar-mastered" class="h-full bg-emerald-600 transition-all duration-500" style="width: 0%"></div>
+          <div id="dash-bar-wrong" class="h-full bg-rose-500 transition-all duration-500" style="width: 0%"></div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3 pt-1">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <button onclick="setCardFilter('all')" data-card-filter="all" class="card-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all theme-pill-active">
+              <span id="filter-label-all">All 99</span>
+            </button>
+            <button onclick="setCardFilter('mastered')" data-card-filter="mastered" class="card-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all theme-btn-outline">
+              Mastered (<span id="filter-count-mastered">0</span>)
+            </button>
+            <button onclick="setCardFilter('wrong')" data-card-filter="wrong" class="card-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all theme-btn-outline">
+              Wrong / Practice (<span id="filter-count-wrong">0</span>)
+            </button>
+            <button onclick="setCardFilter('unreviewed')" data-card-filter="unreviewed" class="card-filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all theme-btn-outline">
+              Unreviewed (<span id="filter-count-unreviewed">99</span>)
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2 flex-wrap">
+            <button id="btn-shuffle" onclick="toggleShuffle()" class="theme-btn-outline px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/>
+                <polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/>
+                <line x1="4" y1="4" x2="9" y2="9"/>
+              </svg>
+              <span id="shuffle-label">Shuffle: Off</span>
+            </button>
+
+            <label class="inline-flex items-center gap-1.5 text-xs font-semibold theme-text-muted">
+              <span class="hidden sm:inline">Front:</span>
+              <select id="front-mode-select" onchange="setFrontMode(this.value)" class="theme-btn-outline px-2.5 py-1.5 rounded-xl text-xs font-semibold focus:outline-none">
+                <option value="number">Number #1–99</option>
+                <option value="arabic">Arabic Name</option>
+                <option value="meaning">English Meaning</option>
+              </select>
+            </label>
+
+            <div class="inline-flex items-center gap-1">
+              <input id="jump-number-input" type="number" min="1" max="99" placeholder="#1–99" class="w-20 px-2.5 py-1.5 rounded-xl text-xs font-semibold theme-btn-outline focus:outline-none" onkeydown="if(event.key==='Enter'){jumpToInputNumber();}" />
+              <button onclick="jumpToInputNumber()" class="theme-btn-primary px-2.5 py-1.5 rounded-xl text-xs font-semibold">Go</button>
+            </div>
+
+            <button id="btn-reset-trigger" onclick="showResetConfirm()" class="px-3 py-1.5 rounded-xl text-xs font-semibold border border-rose-500/40 text-rose-700 bg-rose-500/10 hover:bg-rose-500/20 transition-all">
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <div id="reset-confirm-bar" class="hidden rounded-2xl p-3 border border-rose-500/40 bg-rose-500/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5">
+          <p class="text-xs font-semibold text-rose-900">Clear all Mastered and Wrong/Practice progress? This cannot be undone.</p>
+          <div class="flex items-center gap-2">
+            <button onclick="confirmResetProgress()" class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-rose-600 text-white hover:bg-rose-700 transition-all">
+              Yes, Reset All
+            </button>
+            <button onclick="hideResetConfirm()" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold theme-btn-outline">
+              Cancel
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D STACKED FLASHCARD STAGE -->
+      <div id="flashcard-deck-wrapper" class="space-y-6">
+        <div class="deck-stage">
+          <div id="deck-under-2" class="deck-under-card deck-under-2" aria-hidden="true"></div>
+          <div id="deck-under-1" class="deck-under-card deck-under-1" aria-hidden="true"></div>
+
+          <div id="flashcard-scene" class="flashcard-scene">
+            <div id="card-stamp" class="card-stamp">MASTERED ✓</div>
+
+            <div id="flashcard-motion" class="flashcard-motion">
+              <div id="flashcard-inner" class="flashcard-inner" onclick="flipCard()" role="button" tabindex="0" aria-label="Flip flashcard">
+
+                <!-- FRONT FACE -->
+                <div class="flashcard-face flashcard-front">
+                  <svg class="corner-ornament corner-tl" style="color: var(--accent);" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 56 V16 Q4 4 16 4 H56 M12 44 V18 Q12 12 18 12 H44 M4 28 Q16 28 28 16 Q28 4 28 4"/><circle cx="18" cy="18" r="2.5" fill="currentColor"/></svg>
+                  <svg class="corner-ornament corner-tr" style="color: var(--accent);" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 56 V16 Q4 4 16 4 H56 M12 44 V18 Q12 12 18 12 H44 M4 28 Q16 28 28 16 Q28 4 28 4"/><circle cx="18" cy="18" r="2.5" fill="currentColor"/></svg>
+                  <svg class="corner-ornament corner-bl" style="color: var(--accent);" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 56 V16 Q4 4 16 4 H56 M12 44 V18 Q12 12 18 12 H44 M4 28 Q16 28 28 16 Q28 4 28 4"/><circle cx="18" cy="18" r="2.5" fill="currentColor"/></svg>
+                  <svg class="corner-ornament corner-br" style="color: var(--accent);" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 56 V16 Q4 4 16 4 H56 M12 44 V18 Q12 12 18 12 H44 M4 28 Q16 28 28 16 Q28 4 28 4"/><circle cx="18" cy="18" r="2.5" fill="currentColor"/></svg>
+
+                  <div class="relative z-10 flex items-center justify-between gap-2">
+                    <span id="card-position-pill" class="px-3 py-1 rounded-full text-xs font-bold tracking-wide theme-secondary-bg theme-primary-text border" style="border-color: var(--border-color);">
+                      Card 1 of 99
+                    </span>
+                    <span id="card-status-badge" class="px-3 py-1 rounded-full text-xs font-bold tracking-wide">
+                      Unreviewed
+                    </span>
+                  </div>
+
+                  <div id="card-front-content" class="relative z-10 flex-1 flex flex-col items-center justify-center text-center px-3 my-2"></div>
+
+                  <div class="relative z-10 flex items-center justify-center gap-2 text-xs font-semibold theme-text-muted">
+                    <svg class="w-4 h-4 theme-accent-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                      <path d="M3 3v5h5"/>
+                    </svg>
+                    <span>Tap to Reveal • Press Space to Flip</span>
+                  </div>
+                </div>
+
+                <!-- BACK FACE -->
+                <div class="flashcard-face flashcard-back">
+                  <svg class="corner-ornament corner-tl" style="color: var(--accent-soft);" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 56 V16 Q4 4 16 4 H56 M12 44 V18 Q12 12 18 12 H44 M4 28 Q16 28 28 16 Q28 4 28 4"/><circle cx="18" cy="18" r="2.5" fill="currentColor"/></svg>
+                  <svg class="corner-ornament corner-tr" style="color: var(--accent-soft);" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 56 V16 Q4 4 16 4 H56 M12 44 V18 Q12 12 18 12 H44 M4 28 Q16 28 28 16 Q28 4 28 4"/><circle cx="18" cy="18" r="2.5" fill="currentColor"/></svg>
+                  <svg class="corner-ornament corner-bl" style="color: var(--accent-soft);" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 56 V16 Q4 4 16 4 H56 M12 44 V18 Q12 12 18 12 H44 M4 28 Q16 28 28 16 Q28 4 28 4"/><circle cx="18" cy="18" r="2.5" fill="currentColor"/></svg>
+                  <svg class="corner-ornament corner-br" style="color: var(--accent-soft);" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 56 V16 Q4 4 16 4 H56 M12 44 V18 Q12 12 18 12 H44 M4 28 Q16 28 28 16 Q28 4 28 4"/><circle cx="18" cy="18" r="2.5" fill="currentColor"/></svg>
+
+                  <div class="relative z-10 flex items-center justify-between gap-2">
+                    <span id="card-back-number" class="px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-white/15 border border-white/25">
+                      Name #1 of 99
+                    </span>
+                    <button onclick="event.stopPropagation(); speakCurrentCard();" class="px-3.5 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 bg-white/15 hover:bg-white/25 border border-white/30 transition-all" aria-label="Listen to Real Arabic Voice">
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                      </svg>
+                      <span>Listen</span>
+                    </button>
+                  </div>
+
+                  <div class="relative z-10 flex-1 flex flex-col items-center justify-center text-center px-2 space-y-2">
+                    <div id="card-back-arabic" class="font-arabic text-5xl sm:text-6xl drop-shadow-sm" style="color: var(--accent-soft);">الرَّحْمَٰنُ</div>
+                    <h2 id="card-back-translit" class="font-display text-2xl sm:text-3xl font-bold tracking-wide text-white">Ar-Rahman</h2>
+                    <div id="card-back-meaning" class="text-base sm:text-lg font-semibold text-white/95">The Most Compassionate</div>
+                    <div class="w-16 h-0.5 rounded-full my-1" style="background: var(--accent-soft); opacity: 0.7;"></div>
+                    <p id="card-back-reflection" class="text-xs sm:text-sm text-white/85 max-w-md leading-relaxed">
+                      His all-encompassing mercy embraces every creation in existence without exception.
+                    </p>
+                  </div>
+
+                  <div class="relative z-10 text-center text-[11px] font-medium text-white/70">
+                    Tap anywhere to flip back • Grade yourself below
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="max-w-[660px] mx-auto space-y-3.5">
+          <div class="grid grid-cols-2 gap-3">
+            <button onclick="gradeCurrentCard('wrong')" class="py-3.5 px-4 rounded-2xl font-bold text-sm sm:text-base flex items-center justify-center gap-2 border-2 border-rose-500/60 bg-rose-600 text-white hover:bg-rose-700 shadow-lg hover:-translate-y-0.5 transition-all">
+              <span>✗</span>
+              <span>Need Practice</span>
+            </button>
+            <button onclick="gradeCurrentCard('mastered')" class="py-3.5 px-4 rounded-2xl font-bold text-sm sm:text-base flex items-center justify-center gap-2 border-2 border-emerald-400/70 bg-emerald-700 text-white hover:bg-emerald-800 shadow-lg hover:-translate-y-0.5 transition-all">
+              <span>✓</span>
+              <span>Mastered</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2.5">
+            <button onclick="prevCard()" class="theme-btn-outline py-2.5 px-4 rounded-2xl text-sm font-semibold flex items-center justify-center gap-1.5">
+              <span>←</span>
+              <span>Previous</span>
+            </button>
+            <button onclick="flipCard()" class="theme-btn-primary py-2.5 px-4 rounded-2xl text-sm font-semibold flex items-center justify-center gap-1.5">
+              <span>Flip Card</span>
+            </button>
+            <button onclick="nextCard()" class="theme-btn-outline py-2.5 px-4 rounded-2xl text-sm font-semibold flex items-center justify-center gap-1.5">
+              <span>Next</span>
+              <span>→</span>
+            </button>
+          </div>
+
+          <p class="text-center text-xs theme-text-muted">
+            Shortcuts: <kbd class="px-1.5 py-0.5 rounded bg-black/10 font-mono text-[11px]">Space</kbd> Flip •
+            <kbd class="px-1.5 py-0.5 rounded bg-black/10 font-mono text-[11px]">← / →</kbd> Navigate •
+            <kbd class="px-1.5 py-0.5 rounded bg-black/10 font-mono text-[11px]">1</kbd> Need Practice •
+            <kbd class="px-1.5 py-0.5 rounded bg-black/10 font-mono text-[11px]">2</kbd> Mastered • Swipe left/right on mobile
+          </p>
+        </div>
+      </div>
+
+      <!-- Celebratory Range Complete / Empty Filter State -->
+      <div id="flashcard-empty-state" class="hidden max-w-[660px] mx-auto theme-surface rounded-3xl p-8 sm:p-10 text-center space-y-4">
+        <div class="w-16 h-16 mx-auto rounded-2xl flex items-center justify-center theme-secondary-bg theme-primary-text text-2xl font-bold">✦</div>
+        <h3 id="empty-state-title" class="font-display text-3xl font-bold theme-primary-text">No cards in this category yet</h3>
+        <p id="empty-state-desc" class="text-sm theme-text-muted max-w-md mx-auto">
+          Grade flashcards as Mastered or Need Practice to organize your study deck, or switch back to All Names in your range.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
+          <button id="btn-empty-next-range" onclick="practiceNextSuggestedRange()" class="hidden theme-btn-primary px-6 py-2.5 rounded-2xl text-sm font-bold">
+            Practice Next Range →
+          </button>
+          <button onclick="openPracticeRangeModal()" class="theme-btn-outline px-5 py-2.5 rounded-2xl text-sm font-bold">
+            Choose New Range
+          </button>
+          <button onclick="setCardFilter('all')" class="theme-btn-primary px-5 py-2.5 rounded-2xl text-sm font-bold">
+            Show All in Range
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TAB 2: WATCH & LISTEN (CINEMATIC VISUAL PLAYER)
+         =================================================================== -->
+    <section id="view-video" class="view-section hidden space-y-6">
+      <div class="cinema-stage rounded-3xl p-6 sm:p-10 text-white relative overflow-hidden">
+        <!-- Top Cinema Bar -->
+        <div class="flex items-center justify-between gap-2 flex-wrap mb-6">
+          <span id="cinema-pill" class="px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-white/15 border border-white/25">
+            Name #1 of 99
+          </span>
+          <div class="flex items-center gap-2">
+            <span id="cinema-audio-status" class="px-3 py-1 rounded-full text-xs font-semibold bg-black/25 border border-white/20">
+              Arabic Voice Ready
+            </span>
+            <span id="cinema-play-status" class="px-3 py-1 rounded-full text-xs font-semibold bg-white/15 border border-white/20">
+              Paused
+            </span>
+          </div>
+        </div>
+
+        <!-- Animated Centerpiece -->
+        <div id="cinema-content" class="cinema-animate min-h-[290px] sm:min-h-[330px] flex flex-col items-center justify-center text-center space-y-3 py-4">
+          <div id="cinema-arabic" class="font-arabic text-6xl sm:text-8xl drop-shadow-lg" style="color: var(--accent-soft);">
+            الرَّحْمَٰنُ
+          </div>
+          <h2 id="cinema-translit" class="font-display text-3xl sm:text-5xl font-bold tracking-wide text-white">
+            Ar-Rahman
+          </h2>
+          <div id="cinema-meaning" class="text-lg sm:text-2xl font-semibold text-white/95">
+            The Most Compassionate
+          </div>
+          <div class="w-20 h-0.5 rounded-full my-1" style="background: var(--accent-soft); opacity: 0.75;"></div>
+          <p id="cinema-reflection" class="text-sm sm:text-base text-white/85 max-w-xl leading-relaxed">
+            His all-encompassing mercy embraces every creation in existence without exception.
+          </p>
+        </div>
+
+        <!-- Scrubber -->
+        <div class="mt-6 space-y-2">
+          <div class="flex items-center justify-between text-xs text-white/80 font-semibold">
+            <span id="cinema-scrubber-label">#1 — Ar-Rahman</span>
+            <span id="cinema-range-label">Range: Names 1–99</span>
+          </div>
+          <input id="cinema-slider" type="range" min="1" max="99" value="1" oninput="scrubCinema(this.value)" class="w-full h-2 rounded-lg cursor-pointer" />
+        </div>
+      </div>
+
+      <!-- Clean Cinema Controls Panel -->
+      <div class="theme-surface rounded-3xl p-5 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="flex items-center gap-2.5 flex-wrap justify-center">
+            <button onclick="cinemaPrev()" class="theme-btn-outline px-4 py-3 rounded-2xl text-sm font-bold">← Prev</button>
+            <button onclick="toggleCinemaPlay()" class="theme-btn-primary px-7 py-3 rounded-2xl text-sm font-bold flex items-center gap-2 shadow-lg">
+              <svg id="cinema-play-icon" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="6 4 20 12 6 20 6 4"/>
+              </svg>
+              <span id="cinema-play-label">Play</span>
+            </button>
+            <button onclick="cinemaNext()" class="theme-btn-outline px-4 py-3 rounded-2xl text-sm font-bold">Next →</button>
+            <button onclick="replayCinemaAudio()" class="theme-btn-outline px-4 py-3 rounded-2xl text-sm font-bold inline-flex items-center gap-1.5" title="Replay Real Arabic Voice">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+              </svg>
+              <span>Replay Audio</span>
+            </button>
+          </div>
+
+          <div class="flex items-center gap-2 flex-wrap justify-center">
+            <button id="btn-cinema-repeat" onclick="toggleCinemaRepeat()" class="theme-btn-outline px-3.5 py-2 rounded-xl text-xs font-bold">
+              <span id="cinema-repeat-label">Repeat One: Off</span>
+            </button>
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl theme-secondary-bg border text-xs font-semibold" style="border-color: var(--border-color);">
+              <span>Pause Delay:</span>
+              <input type="range" min="1" max="6" step="0.5" value="2.5" oninput="setCinemaDelay(this.value)" class="w-20 cursor-pointer" />
+              <span id="cinema-delay-val" class="w-8 text-right font-bold">2.5s</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Range Jump Buttons -->
+        <div class="flex items-center gap-2 flex-wrap pt-2 border-t" style="border-color: var(--border-subtle);">
+          <span class="text-xs font-bold uppercase tracking-wider theme-text-muted mr-1">Jump Range:</span>
+          <button onclick="setCinemaRange(1, 99, this)" class="cinema-range-btn theme-pill-active px-3.5 py-1.5 rounded-xl text-xs font-bold">All 1–99</button>
+          <button onclick="setCinemaRange(1, 33, this)" class="cinema-range-btn theme-btn-outline px-3.5 py-1.5 rounded-xl text-xs font-bold">1–33</button>
+          <button onclick="setCinemaRange(34, 66, this)" class="cinema-range-btn theme-btn-outline px-3.5 py-1.5 rounded-xl text-xs font-bold">34–66</button>
+          <button onclick="setCinemaRange(67, 99, this)" class="cinema-range-btn theme-btn-outline px-3.5 py-1.5 rounded-xl text-xs font-bold">67–99</button>
+          <button onclick="setCinemaRange(practiceRangeStart, practiceRangeEnd, this)" class="cinema-range-btn theme-btn-outline px-3.5 py-1.5 rounded-xl text-xs font-bold">
+            Practice Range (<span id="cinema-practice-badge">#1–#99</span>)
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         TAB 3: VOICE TEST — RECORD & LIVE TRANSLITERATION CHECKER
+         =================================================================== -->
+    <section id="view-voice" class="view-section hidden space-y-6">
+
+      <!-- Voice Setup & Controls Card -->
+      <div class="theme-surface rounded-3xl p-5 sm:p-7 space-y-5">
+        <div>
+          <div class="flex items-center gap-2.5 flex-wrap">
+            <h2 class="font-display text-3xl sm:text-4xl font-bold theme-primary-text">Voice Recitation &amp; Recording Test</h2>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-rose-600 text-white">AI Live Checker</span>
+          </div>
+          <p class="text-xs sm:text-sm theme-text-muted mt-1">
+            Press <strong>Start Voice Test</strong> and say the Names in English transliteration or Arabic (e.g., <em>"Ar-Rahman, Ar-Rahim, Al-Malik..."</em>). Each Name pops up live on screen as you say it and corrects you if you skip or mix one up!
+          </p>
+        </div>
+
+        <!-- Range & Mode Configuration -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 pt-1">
+          <div class="lg:col-span-2 rounded-2xl p-4 theme-secondary-bg border space-y-3" style="border-color: var(--border-color);">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider theme-text-muted">1. Choose Names to Recite</span>
+              <div class="flex items-center gap-2">
+                <label class="text-xs font-semibold theme-text-muted">From</label>
+                <input id="voice-start-input" type="number" min="1" max="99" value="1" onchange="syncVoiceRangeFromInputs()" class="w-16 px-2 py-1 rounded-xl text-xs font-bold theme-btn-outline text-center focus:outline-none" />
+                <label class="text-xs font-semibold theme-text-muted">to</label>
+                <input id="voice-end-input" type="number" min="1" max="99" value="20" onchange="syncVoiceRangeFromInputs()" class="w-16 px-2 py-1 rounded-xl text-xs font-bold theme-btn-outline text-center focus:outline-none" />
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <button onclick="setVoiceRange(practiceRangeStart, practiceRangeEnd)" class="voice-preset-btn theme-btn-outline px-2.5 py-1.5 rounded-xl text-xs font-bold">Practice Range (<span id="voice-practice-badge">#1–#99</span>)</button>
+              <button onclick="setVoiceRange(1, 10)" data-vpreset="1-10" class="voice-preset-btn theme-btn-outline px-2.5 py-1.5 rounded-xl text-xs font-bold">1–10</button>
+              <button onclick="setVoiceRange(1, 20)" data-vpreset="1-20" class="voice-preset-btn theme-pill-active px-2.5 py-1.5 rounded-xl text-xs font-bold">1–20</button>
+              <button onclick="setVoiceRange(21, 40)" data-vpreset="21-40" class="voice-preset-btn theme-btn-outline px-2.5 py-1.5 rounded-xl text-xs font-bold">21–40</button>
+              <button onclick="setVoiceRange(1, 33)" data-vpreset="1-33" class="voice-preset-btn theme-btn-outline px-2.5 py-1.5 rounded-xl text-xs font-bold">1–33</button>
+              <button onclick="setVoiceRange(1, 99)" data-vpreset="1-99" class="voice-preset-btn theme-btn-outline px-2.5 py-1.5 rounded-xl text-xs font-bold">All 1–99</button>
+            </div>
+          </div>
+
+          <div class="rounded-2xl p-4 theme-secondary-bg border space-y-3" style="border-color: var(--border-color);">
+            <span class="block text-xs font-bold uppercase tracking-wider theme-text-muted">2. Mode</span>
+            <div class="grid grid-cols-2 gap-1.5">
+              <button onclick="setVoiceMode('sequence')" data-vmode="sequence" class="voice-mode-btn theme-pill-active py-2 px-2 rounded-xl text-xs font-bold">Recite in Order</button>
+              <button onclick="setVoiceMode('prompt')" data-vmode="prompt" class="voice-mode-btn theme-btn-outline py-2 px-2 rounded-xl text-xs font-bold">One-by-One</button>
+            </div>
+            <p class="text-[11px] theme-text-muted">Powered by real microphone audio + Gemini AI recognition (accepts English transliteration or Arabic).</p>
+          </div>
+        </div>
+
+        <!-- Primary Action Bar -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-1">
+          <div class="flex items-center gap-2.5 flex-wrap justify-center sm:justify-start">
+            <button id="btn-voice-start" onclick="startVoiceTest()" class="px-6 py-3.5 rounded-2xl text-sm sm:text-base font-bold bg-rose-600 text-white hover:bg-rose-700 shadow-lg flex items-center gap-2.5 transition-all hover:-translate-y-0.5">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                <line x1="12" y1="19" x2="12" y2="22"/>
+              </svg>
+              <span>Start Voice Test</span>
+            </button>
+
+            <button id="btn-voice-stop" onclick="stopAndFinishVoiceTest()" class="hidden px-5 py-3.5 rounded-2xl text-sm sm:text-base font-bold bg-slate-900 text-white hover:bg-slate-800 shadow-lg flex items-center gap-2 transition-all">
+              <span class="w-3 h-3 rounded-sm bg-rose-500"></span>
+              <span>Stop Test</span>
+            </button>
+
+            <button id="btn-voice-check-now" onclick="flushCurrentVoicePhrase(true)" class="hidden theme-btn-primary px-4 py-3.5 rounded-2xl text-xs sm:text-sm font-bold shadow">
+              ✓ Check What I Just Said
+            </button>
+
+            <button id="btn-voice-skip" onclick="voiceRevealAndAdvance()" class="hidden theme-btn-outline px-4 py-3.5 rounded-2xl text-xs sm:text-sm font-bold">
+              Skip / Reveal →
+            </button>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <div id="voice-mic-badge" class="px-3.5 py-2 rounded-full text-xs font-bold theme-secondary-bg theme-text-muted flex items-center gap-2 border" style="border-color: var(--border-color);">
+              <span id="voice-mic-dot" class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>
+              <span id="voice-mic-status">Ready</span>
+            </div>
+            <div id="voice-visualizer" class="flex items-end gap-1 h-8 px-2" aria-hidden="true">
+              <span class="viz-bar w-1.5 rounded-full bg-rose-500/70" style="height: 6px;"></span>
+              <span class="viz-bar w-1.5 rounded-full bg-rose-500/70" style="height: 10px;"></span>
+              <span class="viz-bar w-1.5 rounded-full bg-rose-500/70" style="height: 6px;"></span>
+              <span class="viz-bar w-1.5 rounded-full bg-rose-500/70" style="height: 12px;"></span>
+              <span class="viz-bar w-1.5 rounded-full bg-rose-500/70" style="height: 6px;"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Microphone Permission / Error Help Banner -->
+        <div id="voice-mic-error" class="hidden rounded-2xl p-4 border-2 border-amber-500/60 bg-amber-500/10 text-amber-950 text-xs sm:text-sm space-y-1">
+          <div class="font-bold">🎙 Microphone Access Needed</div>
+          <p id="voice-mic-error-text">Please allow microphone permission in your browser's address bar and click Start Voice Test again. You can also use the typing box below anytime.</p>
+        </div>
+
+        <!-- Live Current Target Stage -->
+        <div id="voice-live-stage" class="hidden rounded-3xl p-5 sm:p-6 border-2 space-y-4" style="background: var(--bg-card-front); border-color: var(--accent);">
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+            <div class="flex items-center gap-2.5">
+              <span id="voice-expected-pill" class="px-3.5 py-1.5 rounded-full text-xs font-extrabold uppercase tracking-wider theme-pill-active">
+                Say Name #1
+              </span>
+              <span id="voice-progress-text" class="text-xs font-bold theme-text-muted">0 of 20 completed</span>
+            </div>
+            <span id="voice-score-live" class="text-xs font-bold text-emerald-800 bg-emerald-500/15 px-3 py-1 rounded-full border border-emerald-600/30">
+              ✓ 0 Correct • ✗ 0 Corrected
+            </span>
+          </div>
+
+          <div id="voice-prompt-hint" class="hidden rounded-2xl p-4 text-center theme-secondary-bg border" style="border-color: var(--border-color);">
+            <div class="text-[11px] font-bold uppercase tracking-wider theme-text-muted">Meaning Hint</div>
+            <div id="voice-prompt-meaning" class="font-display text-2xl sm:text-3xl font-bold theme-primary-text mt-0.5">The Most Compassionate</div>
+          </div>
+
+          <div class="rounded-2xl px-4 py-3 bg-white/75 border flex items-center justify-between gap-3" style="border-color: var(--border-subtle);">
+            <div class="text-xs sm:text-sm min-w-0">
+              <span class="font-bold theme-text-muted mr-1.5">Hearing:</span>
+              <span id="voice-live-transcript" class="italic font-semibold theme-primary-text">Listening for your voice...</span>
+            </div>
+          </div>
+
+          <!-- Instant Live Correction Banner -->
+          <div id="voice-correction-alert" class="hidden rounded-2xl p-4 border-2 border-rose-500/60 bg-rose-500/10 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div class="space-y-1">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-rose-700">⚠ Live Correction</div>
+                <p id="voice-correction-msg" class="text-sm sm:text-base font-bold text-rose-950"></p>
+              </div>
+              <button onclick="speakVoiceExpected()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-white border border-rose-400 text-rose-800 hover:bg-rose-50 inline-flex items-center gap-1.5 shrink-0">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                </svg>
+                <span>Hear Real Arabic Voice</span>
+              </button>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <button onclick="dismissVoiceCorrection()" class="px-4 py-2 rounded-xl text-xs font-bold bg-rose-600 text-white hover:bg-rose-700 transition-all">
+                Try #<span id="voice-retry-num">1</span> Again
+              </button>
+              <button onclick="voiceRevealAndAdvance()" class="px-4 py-2 rounded-xl text-xs font-bold theme-btn-outline">
+                Reveal #<span id="voice-reveal-num">1</span> &amp; Move On →
+              </button>
+            </div>
+          </div>
+
+          <!-- Type Transliteration Fallback -->
+          <div class="pt-1 flex items-center gap-2">
+            <input id="voice-type-fallback" type="text" placeholder="Type transliteration here (e.g. Ar-Rahman) & press Enter..." class="flex-1 px-4 py-2.5 rounded-xl text-xs sm:text-sm theme-btn-outline focus:outline-none" onkeydown="if(event.key==='Enter'){submitTypedTransliteration();}" />
+            <button onclick="submitTypedTransliteration()" class="theme-btn-primary px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold shrink-0">Check</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIVE REVEALED NAMES BOARD -->
+      <div id="voice-revealed-wrapper" class="hidden space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="font-display text-2xl font-bold theme-primary-text">Live Recitation Board</h3>
+          <span class="text-xs font-semibold theme-text-muted">Names appear live as you speak them</span>
+        </div>
+        <div id="voice-revealed-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- VOICE TEST RESULTS & RECORDING PLAYBACK SUMMARY -->
+      <div id="voice-results-panel" class="hidden theme-surface rounded-3xl p-6 sm:p-8 space-y-6">
+        <div class="text-center space-y-2">
+          <div id="voice-res-percent" class="font-display text-6xl sm:text-7xl font-bold theme-primary-text">100%</div>
+          <h3 id="voice-res-heading" class="font-display text-3xl font-bold theme-primary-text">Voice Test Complete!</h3>
+          <p id="voice-res-summary" class="text-sm theme-text-muted">You recited 20 out of 20 Names correctly.</p>
+        </div>
+
+        <div id="voice-playback-box" class="hidden rounded-2xl p-4 theme-secondary-bg border flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3" style="border-color: var(--border-color);">
+          <div class="space-y-1">
+            <div class="text-xs font-bold uppercase tracking-wider theme-primary-text">🎙 Play Back Your Recording</div>
+            <p class="text-[11px] theme-text-muted">Listen to your recitation or download it to your device.</p>
+          </div>
+          <div class="flex items-center gap-2.5 flex-wrap">
+            <audio id="voice-audio-player" controls class="h-10 max-w-full"></audio>
+            <a id="voice-download-link" download="asma-husna-recitation.wav" class="theme-btn-outline px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap">
+              Download WAV
+            </a>
+          </div>
+        </div>
+
+        <div class="space-y-2.5">
+          <h4 class="text-xs font-bold uppercase tracking-wider theme-text-muted">Recitation Breakdown</h4>
+          <div id="voice-res-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="btn-voice-add-missed" onclick="addVoiceMissedToFlashcards()" class="hidden px-5 py-3 rounded-2xl text-sm font-bold bg-rose-600 text-white hover:bg-rose-700 transition-all">
+            Add Missed to Flashcards Practice List
+          </button>
+          <button id="btn-voice-retry-missed" onclick="retryVoiceMissed()" class="hidden theme-btn-outline px-5 py-3 rounded-2xl text-sm font-bold">
+            Retry Missed Names
+          </button>
+          <button onclick="startVoiceTest()" class="theme-btn-primary px-6 py-3 rounded-2xl text-sm font-bold">
+            Test Again
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="max-w-6xl mx-auto px-4 sm:px-6 pb-10 pt-4 text-center text-xs theme-text-muted">
+    <p>Asma Allah al-Husna — The 99 Beautiful Names of Allah • Reflect, recite, and call upon Him by His Beautiful Names.</p>
+  </footer>
+
+  <!-- =====================================================================
+       APPLICATION DATA & INTERACTIVE LOGIC
+       ===================================================================== -->
+  <script>
+    /* =====================================================================
+       COMPLETE DATASET: ALL 99 NAMES OF ALLAH (1 TO 99)
+       ===================================================================== */
+    const NAMES = [
+      { id: 1, arabic: "الرَّحْمَٰنُ", translit: "Ar-Rahman", meaning: "The Most Compassionate", reflection: "His all-encompassing mercy embraces every creation in existence without exception.", aliases: ["rahman", "rahmaan", "roman", "ramen", "rachman", "arman"] },
+      { id: 2, arabic: "الرَّحِيمُ", translit: "Ar-Rahim", meaning: "The Most Merciful", reflection: "His enduring, intimate mercy comforts and elevates the hearts of those who turn to Him.", aliases: ["rahim", "raheem", "rahem", "reheem"] },
+      { id: 3, arabic: "الْمَلِكُ", translit: "Al-Malik", meaning: "The King & Absolute Sovereign", reflection: "He reigns over the heavens and earth with complete authority, free from all need.", aliases: ["malik", "malek", "malick", "maliq", "melik"] },
+      { id: 4, arabic: "الْقُدُّوسُ", translit: "Al-Quddus", meaning: "The Most Pure & Sacred", reflection: "He is exalted beyond every imperfection, flaw, or limitation known to creation.", aliases: ["quddus", "qudus", "kudos", "kudus", "quddoos", "cuddus"] },
+      { id: 5, arabic: "السَّلَامُ", translit: "As-Salam", meaning: "The Source of Peace", reflection: "True serenity of heart and safety from harm flow solely from His presence.", aliases: ["salam", "salaam", "salon", "salem", "selam"] },
+      { id: 6, arabic: "الْمُؤْمِنُ", translit: "Al-Mu'min", meaning: "The Granter of Security & Faith", reflection: "He illuminates hearts with certainty and shields His servants from fear.", aliases: ["mumin", "momin", "muhmin", "mormon", "moment", "momen"] },
+      { id: 7, arabic: "الْمُهَيْمِنُ", translit: "Al-Muhaymin", meaning: "The Guardian & Overseer", reflection: "Nothing escapes His watchful care as He protects and sustains all that exists.", aliases: ["muhaymin", "muhaimin", "mohaimin", "muhamin", "hymen"] },
+      { id: 8, arabic: "الْعَزِيزُ", translit: "Al-Aziz", meaning: "The Almighty", reflection: "His invincible strength can never be overcome, and true honor belongs to Him alone.", aliases: ["aziz", "azeez", "azis", "asees"] },
+      { id: 9, arabic: "الْجَبَّارُ", translit: "Al-Jabbar", meaning: "The Compeller & Restorer", reflection: "He mends broken hearts and sets right what no human power could ever repair.", aliases: ["jabbar", "jabar", "jabr", "jubbar"] },
+      { id: 10, arabic: "الْمُتَكَبِّرُ", translit: "Al-Mutakabbir", meaning: "The Supreme & Majestic", reflection: "Grandeur and greatness belong exclusively to Him, humbling every earthly pride.", aliases: ["mutakabbir", "mutakabir", "motakabir", "mutakaber"] },
+      { id: 11, arabic: "الْخَالِقُ", translit: "Al-Khaliq", meaning: "The Creator", reflection: "He brings everything into existence from nothingness with purposeful wisdom.", aliases: ["khaliq", "khalik", "halik", "haliq", "khaleeq", "caliq"] },
+      { id: 12, arabic: "الْبَارِئُ", translit: "Al-Bari'", meaning: "The Evolver & Maker", reflection: "He shapes creation in seamless harmony, free of any discord or defect.", aliases: ["bari", "barry", "berry", "baari", "barie"] },
+      { id: 13, arabic: "الْمُصَوِّرُ", translit: "Al-Musawwir", meaning: "The Fashioner of Forms", reflection: "Every unique face, leaf, and galaxy reflects the artistry of His design.", aliases: ["musawwir", "musawir", "musavir", "mosawir", "musawer"] },
+      { id: 14, arabic: "الْغَفَّارُ", translit: "Al-Ghaffar", meaning: "The Repeatedly Forgiving", reflection: "No matter how often a servant stumbles, His door of forgiveness remains open.", aliases: ["ghaffar", "ghafar", "gaffar", "gafar", "kafar"] },
+      { id: 15, arabic: "الْقَهَّارُ", translit: "Al-Qahhar", meaning: "The All-Subduing", reflection: "Every force in the universe submits effortlessly to His irresistible will.", aliases: ["qahhar", "qahar", "kahar", "kahhar", "gahar"] },
+      { id: 16, arabic: "الْوَهَّابُ", translit: "Al-Wahhab", meaning: "The Supreme Bestower", reflection: "He gives abundant, unearned blessings purely out of boundless generosity.", aliases: ["wahhab", "wahab", "wahob", "waheb"] },
+      { id: 17, arabic: "الرَّزَّاقُ", translit: "Ar-Razzaq", meaning: "The Eternal Provider", reflection: "He nourishes both body and soul, delivering sustenance from directions unimagined.", aliases: ["razzaq", "razaq", "razak", "razzak", "roszak"] },
+      { id: 18, arabic: "الْفَتَّاحُ", translit: "Al-Fattah", meaning: "The Opener & Judge", reflection: "He unlocks closed doors of mercy, guidance, and relief at the exact moment needed.", aliases: ["fattah", "fatah", "fatta", "fata"] },
+      { id: 19, arabic: "الْعَلِيمُ", translit: "Al-Alim", meaning: "The All-Knowing", reflection: "He knows every whispered prayer, unspoken ache, and hidden leaf that falls.", aliases: ["alim", "aleem", "aliem", "elime"] },
+      { id: 20, arabic: "الْقَابِضُ", translit: "Al-Qabid", meaning: "The Withholder", reflection: "When He withholds, it is with wisdom that protects the heart and teaches reliance.", aliases: ["qabid", "kabid", "qabidh", "qabiz", "cabid"] },
+      { id: 21, arabic: "الْبَاسِطُ", translit: "Al-Basit", meaning: "The Expander", reflection: "He widens hearts with tranquility and expands provision whenever He wills.", aliases: ["basit", "baset", "basith", "basset", "bassit"] },
+      { id: 22, arabic: "الْخَافِضُ", translit: "Al-Khafid", meaning: "The Abaser", reflection: "He humbles arrogance and lowers injustice so truth may stand clear.", aliases: ["khafid", "hafid", "khafidh", "kafid", "khafiz"] },
+      { id: 23, arabic: "الرَّافِعُ", translit: "Ar-Rafi'", meaning: "The Exalter", reflection: "He elevates the humble in rank, wisdom, and dignity in this life and the next.", aliases: ["rafi", "rafee", "rafe", "raffi", "rafie"] },
+      { id: 24, arabic: "الْمُعِزُّ", translit: "Al-Mu'izz", meaning: "The Bestower of Honor", reflection: "Lasting nobility comes only through nearness to Him, not from worldly acclaim.", aliases: ["muizz", "muiz", "moiz", "moizz", "moez"] },
+      { id: 25, arabic: "الْمُذِلُّ", translit: "Al-Mudhill", meaning: "The Humiliator", reflection: "He strips away false power from tyrants and reveals the fragility of ego.", aliases: ["mudhill", "mudhil", "muzil", "mudil", "modil"] },
+      { id: 26, arabic: "السَّمِيعُ", translit: "As-Sami'", meaning: "The All-Hearing", reflection: "Even a silent tear or faint sigh is heard immediately by Him without barrier.", aliases: ["sami", "samee", "sammy", "sammi", "same"] },
+      { id: 27, arabic: "الْبَصِيرُ", translit: "Al-Basir", meaning: "The All-Seeing", reflection: "He sees every hidden effort, quiet act of kindness, and step taken in the dark.", aliases: ["basir", "baseer", "basser", "basheer"] },
+      { id: 28, arabic: "الْحَكَمُ", translit: "Al-Hakam", meaning: "The Impartial Judge", reflection: "His decrees are final, balanced, and untouched by bias or error.", aliases: ["hakam", "hakkam", "hackam", "hakem"] },
+      { id: 29, arabic: "الْعَدْلُ", translit: "Al-Adl", meaning: "The Utterly Just", reflection: "Not even an atom's weight of goodness or wrong is ever misplaced in His scales.", aliases: ["adl", "adel", "adle", "addle", "adul"] },
+      { id: 30, arabic: "اللَّطِيفُ", translit: "Al-Latif", meaning: "The Subtle & Gentle", reflection: "He weaves kindness into life's quietest details in ways we often recognize only later.", aliases: ["latif", "lateef", "latiff", "latheef"] },
+      { id: 31, arabic: "الْخَبِيرُ", translit: "Al-Khabir", meaning: "The All-Aware", reflection: "He is intimately acquainted with the innermost realities behind every outward event.", aliases: ["khabir", "khabeer", "habir", "kabir", "habeer"] },
+      { id: 32, arabic: "الْحَلِيمُ", translit: "Al-Halim", meaning: "The Most Forbearing", reflection: "Despite witnessing human shortcomings, He responds with patience and grants time to return.", aliases: ["halim", "haleem", "halem", "helim"] },
+      { id: 33, arabic: "الْعَظِيمُ", translit: "Al-Azim", meaning: "The Magnificent", reflection: "His greatness surpasses every horizon the mind can imagine or words can describe.", aliases: ["azim", "azeem", "adheem", "azem", "aseem"] },
+      { id: 34, arabic: "الْغَفُورُ", translit: "Al-Ghafur", meaning: "The All-Forgiving", reflection: "He conceals faults and replaces sincere regret with mercy and renewal.", aliases: ["ghafur", "ghafoor", "gafur", "gafoor", "kafur"] },
+      { id: 35, arabic: "الشَّكُورُ", translit: "Ash-Shakur", meaning: "The Most Appreciative", reflection: "He rewards the smallest sincere deed with blessings multiplied far beyond measure.", aliases: ["shakur", "shakoor", "shakor", "shukur"] },
+      { id: 36, arabic: "الْعَلِيُّ", translit: "Al-Aliyy", meaning: "The Most High", reflection: "He rises infinitely above all creation in essence, status, and perfection.", aliases: ["aliyy", "ali", "alee", "ally", "alley"] },
+      { id: 37, arabic: "الْكَبِيرُ", translit: "Al-Kabir", meaning: "The Most Great", reflection: "Every worry shrinks into perspective the moment we remember how great He is.", aliases: ["kabir", "kabeer", "cabeer", "kaber"] },
+      { id: 38, arabic: "الْحَفِيظُ", translit: "Al-Hafiz", meaning: "The Preserver", reflection: "He safeguards faith, life, and every good deed entrusted to His care.", aliases: ["hafiz", "hafeez", "hafidh", "hafez", "hafis"] },
+      { id: 39, arabic: "الْمُقِيتُ", translit: "Al-Muqit", meaning: "The Sustainer & Nourisher", reflection: "He measures out the exact strength and nourishment every creature requires each day.", aliases: ["muqit", "muqeet", "mukit", "moqit", "mukeet"] },
+      { id: 40, arabic: "الْحَسِيبُ", translit: "Al-Hasib", meaning: "The Reckoner & Sufficient", reflection: "He is completely sufficient for the one who relies on Him and takes fair account of all.", aliases: ["hasib", "haseeb", "hasseb", "hasieb"] },
+      { id: 41, arabic: "الْجَلِيلُ", translit: "Al-Jalil", meaning: "The Majestic", reflection: "His awe-inspiring splendor fills reflective hearts with reverence and humility.", aliases: ["jalil", "jaleel", "jalel", "jallil"] },
+      { id: 42, arabic: "الْكَرِيمُ", translit: "Al-Karim", meaning: "The Most Generous", reflection: "He gives before being asked and honors those who turn to Him with hope.", aliases: ["karim", "kareem", "cream", "careem", "kerim"] },
+      { id: 43, arabic: "الرَّقِيبُ", translit: "Ar-Raqib", meaning: "The Watchful", reflection: "Remembering His constant, caring awareness cultivates sincerity in private and public.", aliases: ["raqib", "raqeeb", "rakib", "rakeeb", "raqeb"] },
+      { id: 44, arabic: "الْمُجِيبُ", translit: "Al-Mujib", meaning: "The Responsive One", reflection: "No sincere call goes unanswered; He responds with what is truly best for you.", aliases: ["mujib", "mujeeb", "mojib", "mojeeb"] },
+      { id: 45, arabic: "الْوَاسِعُ", translit: "Al-Wasi'", meaning: "The All-Encompassing", reflection: "His mercy, knowledge, and bounty have no borders and never run dry.", aliases: ["wasi", "wasee", "wasiu", "wasey", "wassy"] },
+      { id: 46, arabic: "الْحَكِيمُ", translit: "Al-Hakim", meaning: "The All-Wise", reflection: "Every delay, detour, and blessing is placed with flawless timing and purpose.", aliases: ["hakim", "hakeem", "hakem", "hackeem"] },
+      { id: 47, arabic: "الْوَدُودُ", translit: "Al-Wadud", meaning: "The Most Loving", reflection: "He loves His servants actively and plants affection and warmth within believing hearts.", aliases: ["wadud", "wadood", "wood", "wadoud"] },
+      { id: 48, arabic: "الْمَجِيدُ", translit: "Al-Majid", meaning: "The Most Glorious", reflection: "His noble attributes and boundless generosity merit timeless praise.", aliases: ["majid", "majeed", "majed"] },
+      { id: 49, arabic: "الْبَاعِثُ", translit: "Al-Ba'ith", meaning: "The Resurrector", reflection: "He revives dormant hearts with guidance today and awakens all souls for eternity.", aliases: ["baith", "bais", "baeth", "ba'ith", "bayth"] },
+      { id: 50, arabic: "الشَّهِيدُ", translit: "Ash-Shahid", meaning: "The Universal Witness", reflection: "You are never unseen in your struggles; He witnesses your patience and sincerity.", aliases: ["shahid", "shaheed", "shahed", "shaid"] },
+      { id: 51, arabic: "الْحَقُّ", translit: "Al-Haqq", meaning: "The Absolute Truth", reflection: "Amid fleeting illusions, He alone is eternal reality and His promise never fails.", aliases: ["haqq", "haq", "hak", "hack", "huck"] },
+      { id: 52, arabic: "الْوَكِيلُ", translit: "Al-Wakil", meaning: "The Disposer of Affairs", reflection: "Entrusting your burdens to Him transforms anxiety into peaceful confidence.", aliases: ["wakil", "wakeel", "vakeel", "wakel"] },
+      { id: 53, arabic: "الْقَوِيُّ", translit: "Al-Qawiyy", meaning: "The All-Strong", reflection: "When your own energy fades, leaning on His inexhaustible strength carries you forward.", aliases: ["qawiyy", "qawi", "kawi", "qawee", "cawi", "qawiy"] },
+      { id: 54, arabic: "الْمَتِينُ", translit: "Al-Matin", meaning: "The Firm & Steadfast", reflection: "His power never weakens, wavers, or experiences fatigue.", aliases: ["matin", "mateen", "maten", "matine"] },
+      { id: 55, arabic: "الْوَلِيُّ", translit: "Al-Waliyy", meaning: "The Protecting Friend", reflection: "He stands beside the believers, guiding them gently out of darkness into light.", aliases: ["waliyy", "wali", "wally", "waleey", "walee"] },
+      { id: 56, arabic: "الْحَمِيدُ", translit: "Al-Hamid", meaning: "The Praiseworthy", reflection: "He is worthy of gratitude in ease and hardship alike for His perfection.", aliases: ["hamid", "hameed", "hamed", "hammid"] },
+      { id: 57, arabic: "الْمُحْصِي", translit: "Al-Muhsi", meaning: "The All-Enumerating", reflection: "Every breath, star, and quiet moment of devotion is precisely accounted for by Him.", aliases: ["muhsi", "mohsi", "muhsee", "musi", "muhsy"] },
+      { id: 58, arabic: "الْمُبْدِئُ", translit: "Al-Mubdi'", meaning: "The Originator", reflection: "He initiates every beginning without prior blueprint or external assistance.", aliases: ["mubdi", "mubdee", "mobdi", "mubdiu"] },
+      { id: 59, arabic: "الْمُعِيدُ", translit: "Al-Mu'id", meaning: "The Restorer", reflection: "He brings life back after stillness and renews hope after every season of loss.", aliases: ["muid", "mueed", "moid", "moeed", "mu'id"] },
+      { id: 60, arabic: "الْمُحْيِي", translit: "Al-Muhyi", meaning: "The Giver of Life", reflection: "He breathes vitality into barren earth and awakens weary souls with faith.", aliases: ["muhyi", "muhyee", "mohyi", "muhi"] },
+      { id: 61, arabic: "الْمُمِيتُ", translit: "Al-Mumit", meaning: "The Bringer of Death", reflection: "He decrees the close of earthly life as a doorway to meeting Him.", aliases: ["mumit", "mumeet", "momit", "momeet"] },
+      { id: 62, arabic: "الْحَيُّ", translit: "Al-Hayy", meaning: "The Ever-Living", reflection: "His life has neither beginning nor end, anchoring every transient creature.", aliases: ["hayy", "hay", "hi", "high", "hai", "hayyu"] },
+      { id: 63, arabic: "الْقَيُّومُ", translit: "Al-Qayyum", meaning: "The Self-Subsisting Sustainer", reflection: "He upholds the entire cosmos effortlessly without slumber or rest.", aliases: ["qayyum", "qayoom", "kayum", "qayum", "kayoom"] },
+      { id: 64, arabic: "الْوَاجِدُ", translit: "Al-Wajid", meaning: "The Perceiver & Finder", reflection: "He lacks nothing and possesses complete richness in Himself.", aliases: ["wajid", "waajid", "wajed", "wajeed"] },
+      { id: 65, arabic: "الْمَاجِدُ", translit: "Al-Majid", meaning: "The Illustrious & Noble", reflection: "His nobility shines through endless kindness, honor, and dignity.", aliases: ["majid", "maajid", "majed", "majeed"] },
+      { id: 66, arabic: "الْوَاحِدُ", translit: "Al-Wahid", meaning: "The One", reflection: "Uniting the heart around Him alone frees you from chasing scattered attachments.", aliases: ["wahid", "waheed", "wahed", "wahhid"] },
+      { id: 67, arabic: "الْأَحَدُ", translit: "Al-Ahad", meaning: "The Unique & Indivisible", reflection: "He is utterly incomparable, without partner, equal, or division.", aliases: ["ahad", "ahed", "ahhad", "ahead"] },
+      { id: 68, arabic: "الصَّمَدُ", translit: "As-Samad", meaning: "The Eternal Refuge", reflection: "Every creature depends on Him completely, while He depends on none.", aliases: ["samad", "samed", "sammad", "somad"] },
+      { id: 69, arabic: "الْقَادِرُ", translit: "Al-Qadir", meaning: "The Omnipotent", reflection: "Nothing is impossible for Him; what He wills comes into being with ease.", aliases: ["qadir", "kadir", "qadeer", "kader", "qader"] },
+      { id: 70, arabic: "الْمُقْتَدِرُ", translit: "Al-Muqtadir", meaning: "The All-Determiner", reflection: "He executes His decrees with perfect mastery over every cause and outcome.", aliases: ["muqtadir", "muktadir", "moqtadir", "muqtader"] },
+      { id: 71, arabic: "الْمُقَدِّمُ", translit: "Al-Muqaddim", meaning: "The Expediter", reflection: "He brings forward what benefits you and draws sincere hearts closer to Him.", aliases: ["muqaddim", "muqadim", "mukaddim", "mokadim"] },
+      { id: 72, arabic: "الْمُؤَخِّرُ", translit: "Al-Mu'akhkhir", meaning: "The Delayer", reflection: "What He postpones is held back in wisdom until the moment you are ready.", aliases: ["muakhkhir", "muakhir", "moakhir", "muakher", "muakhkher"] },
+      { id: 73, arabic: "الْأَوَّلُ", translit: "Al-Awwal", meaning: "The First", reflection: "He existed before time began, the timeless origin of every blessing.", aliases: ["awwal", "awal", "owel", "owl", "avval"] },
+      { id: 74, arabic: "الْآخِرُ", translit: "Al-Akhir", meaning: "The Last", reflection: "He remains forever after all worldly things pass away, our ultimate return.", aliases: ["akhir", "akher", "aakhir", "akeer", "akir"] },
+      { id: 75, arabic: "الظَّاهِرُ", translit: "Az-Zahir", meaning: "The Manifest", reflection: "Signs of His beauty and wisdom are unmistakably visible across all creation.", aliases: ["zahir", "zaheer", "dhahir", "zaher", "tahir"] },
+      { id: 76, arabic: "الْبَاطِنُ", translit: "Al-Batin", meaning: "The Hidden", reflection: "Though beyond mortal sight, He is closer to your heart than your own thoughts.", aliases: ["batin", "baatin", "baten", "baton", "button"] },
+      { id: 77, arabic: "الْوَالِي", translit: "Al-Wali", meaning: "The Sole Governor", reflection: "He directs the affairs of every atom and galaxy with gracious care.", aliases: ["wali", "waali", "wally", "walee"] },
+      { id: 78, arabic: "الْمُتَعَالِي", translit: "Al-Muta'ali", meaning: "The Self-Exalted", reflection: "He transcends every human comparison in majesty, purity, and sovereignty.", aliases: ["mutaali", "mutali", "motaali", "mutaalee", "mutaal"] },
+      { id: 79, arabic: "الْبَرُّ", translit: "Al-Barr", meaning: "The Source of All Goodness", reflection: "Every gentle blessing, answered prayer, and moment of ease traces back to His kindness.", aliases: ["barr", "bar", "baar", "berr"] },
+      { id: 80, arabic: "التَّوَّابُ", translit: "At-Tawwab", meaning: "The Ever-Acceptor of Repentance", reflection: "He inspires the heart to repent and welcomes every returning servant with joy.", aliases: ["tawwab", "tawab", "towab", "taweb"] },
+      { id: 81, arabic: "الْمُنْتَقِمُ", translit: "Al-Muntaqim", meaning: "The Avenger of Justice", reflection: "He upholds the oppressed and ensures persistent injustice is answered with fair accountability.", aliases: ["muntaqim", "muntakim", "montaqim", "muntaqem"] },
+      { id: 82, arabic: "الْعَفُوُّ", translit: "Al-Afuww", meaning: "The Pardoner & Effacer of Sins", reflection: "He does not merely forgive mistakes—He wipes them away as though they never happened.", aliases: ["afuww", "afu", "afoo", "afuw", "afwu"] },
+      { id: 83, arabic: "الرَّؤُوفُ", translit: "Ar-Ra'uf", meaning: "The Most Kind & Clement", reflection: "His tender compassion softens life's trials and spares us burdens beyond our strength.", aliases: ["rauf", "raoof", "roof", "raouf", "ra'uf"] },
+      { id: 84, arabic: "مَالِكُ الْمُلْكِ", translit: "Malik-ul-Mulk", meaning: "Master of All Sovereignty", reflection: "Every kingdom, opportunity, and resource rests securely in His generous hands.", aliases: ["malikulmulk", "malikmulk", "malik al mulk", "malik ul mulk", "malek ul mulk"] },
+      { id: 85, arabic: "ذُو الْجَلَالِ وَالْإِكْرَامِ", translit: "Dhul-Jalali wal-Ikram", meaning: "Lord of Majesty & Generosity", reflection: "He unites awe-inspiring grandeur with overflowing honor and tenderness toward His servants.", aliases: ["dhuljalaliwalikram", "zuljalaliwalikram", "jalali wal ikram", "dhul jalali", "zul jalal"] },
+      { id: 86, arabic: "الْمُقْسِطُ", translit: "Al-Muqsit", meaning: "The Equitable", reflection: "He restores complete fairness and heals every wrong done to the patient.", aliases: ["muqsit", "muksit", "moqsit", "muqset"] },
+      { id: 87, arabic: "الْجَامِعُ", translit: "Al-Jami'", meaning: "The Gatherer", reflection: "He brings together scattered hearts, reunites loved ones, and gathers all creation.", aliases: ["jami", "jamee", "jamie", "jaami", "jamiu"] },
+      { id: 88, arabic: "الْغَنِيُّ", translit: "Al-Ghaniyy", meaning: "The Self-Sufficient", reflection: "He needs nothing from anyone, yet invites us to ask from His infinite treasures.", aliases: ["ghaniyy", "ghani", "gani", "ghanee", "ganey"] },
+      { id: 89, arabic: "الْمُغْنِي", translit: "Al-Mughni", meaning: "The Enricher", reflection: "He grants true richness—contentment of the soul alongside provision of the hand.", aliases: ["mughni", "mugni", "moghni", "mughnee"] },
+      { id: 90, arabic: "الْمَانِعُ", translit: "Al-Mani'", meaning: "The Preventer of Harm", reflection: "Many closed doors are His quiet shield turning unseen harm away from you.", aliases: ["mani", "manee", "manny", "maani", "maniu"] },
+      { id: 91, arabic: "الضَّارُّ", translit: "Ad-Darr", meaning: "The Distresser & Tester", reflection: "No hardship touches a soul except by His permission, carrying hidden wisdom and purification.", aliases: ["darr", "dar", "daar", "dharr", "zarr"] },
+      { id: 92, arabic: "النَّافِعُ", translit: "An-Nafi'", meaning: "The Propitious & Benefactor", reflection: "All true benefit, healing, and lasting good come solely through His decree.", aliases: ["nafi", "nafee", "nafe", "naffy", "nafi'"] },
+      { id: 93, arabic: "النُّورُ", translit: "An-Nur", meaning: "The Light", reflection: "His light illuminates bewildered hearts and makes the path of truth unmistakably clear.", aliases: ["nur", "noor", "nor", "nure"] },
+      { id: 94, arabic: "الْهَادِي", translit: "Al-Hadi", meaning: "The Guide", reflection: "He gently leads every seeking soul step by step toward clarity and peace.", aliases: ["hadi", "hadee", "haadi", "hardy", "hady"] },
+      { id: 95, arabic: "الْبَدِيعُ", translit: "Al-Badi'", meaning: "The Incomparable Originator", reflection: "He crafts wonders with unmatched originality, never bound by precedent.", aliases: ["badi", "badee", "buddy", "bady", "badiu"] },
+      { id: 96, arabic: "الْبَاقِي", translit: "Al-Baqi", meaning: "The Everlasting", reflection: "While seasons fade, His love, reward, and presence endure without end.", aliases: ["baqi", "baki", "baqee", "bakee", "baqiy"] },
+      { id: 97, arabic: "الْوَارِثُ", translit: "Al-Warith", meaning: "The Ultimate Inheritor", reflection: "Everything entrusted to us temporarily returns in the end to its true Owner.", aliases: ["warith", "waris", "waarith", "warit", "worth"] },
+      { id: 98, arabic: "الرَّشِيدُ", translit: "Ar-Rashid", meaning: "The Guide to the Right Path", reflection: "He directs affairs with unerring rectitude and grants sound judgment to those who ask.", aliases: ["rashid", "rasheed", "rashed", "rasheid"] },
+      { id: 99, arabic: "الصَّبُورُ", translit: "As-Sabur", meaning: "The Most Patient", reflection: "His boundless patience gives every soul room to grow, reflect, and return to Him.", aliases: ["sabur", "saboor", "sober", "sabor", "subur"] }
+    ];
+
+    /* =====================================================================
+       STORAGE & GLOBAL APPLICATION STATE
+       ===================================================================== */
+    const STORAGE_KEYS = {
+      theme: "asma_husna_theme",
+      themeChosen: "asma_husna_theme_chosen",
+      mastered: "asma_husna_mastered",
+      wrong: "asma_husna_wrong",
+      rangeStart: "asma_husna_range_start",
+      rangeEnd: "asma_husna_range_end",
+      askRangeEachTime: "asma_husna_ask_range"
+    };
+
+    function safeGetStorage(key, fallback = null) {
+      try {
+        const val = localStorage.getItem(key);
+        return val !== null ? val : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSetStorage(key, value) {
+      try {
+        localStorage.setItem(key, value);
+      } catch (e) {}
+    }
+
+    let currentTheme = safeGetStorage(STORAGE_KEYS.theme, "emerald");
+    let masteredSet = new Set(JSON.parse(safeGetStorage(STORAGE_KEYS.mastered, "[]")));
+    let wrongSet = new Set(JSON.parse(safeGetStorage(STORAGE_KEYS.wrong, "[]")));
+    let activeTab = "flashcards";
+
+    // Flashcards state
+    let practiceRangeStart = Math.max(1, Math.min(99, parseInt(safeGetStorage(STORAGE_KEYS.rangeStart, "1"), 10) || 1));
+    let practiceRangeEnd = Math.max(practiceRangeStart, Math.min(99, parseInt(safeGetStorage(STORAGE_KEYS.rangeEnd, "99"), 10) || 99));
+    let askRangeEachTime = safeGetStorage(STORAGE_KEYS.askRangeEachTime, "true") !== "false";
+    let cardFilter = "all";
+    let isShuffled = false;
+    let frontMode = "number";
+    let deck = [...NAMES];
+    let currentIndex = 0;
+    let isFlipped = false;
+    let isAnimatingCard = false;
+
+    // Watch & Listen (Cinema) state
+    let cinemaIndex = 0;
+    let cinemaRangeStart = 0;
+    let cinemaRangeEnd = 98;
+    let cinemaPlaying = false;
+    let cinemaRepeatOne = false;
+    let cinemaDelaySec = 2.5;
+    let cinemaTimer = null;
+
+    // Voice Test state
+    let voiceRangeStart = 1;
+    let voiceRangeEnd = 20;
+    let voiceMode = "sequence";
+    let voiceQueue = [];
+    let voiceIdx = 0;
+    let voiceResults = [];
+    let voiceActive = false;
+    let voiceAwaitingCorrectionAction = false;
+    let voiceSessionId = 0;
+    let speechRec = null;
+    let usingSpeechFallback = false;
+    let mediaStream = null;
+    let recordedAudioUrl = null;
+    let audioCtx = null;
+    let micAudioCtx = null;
+    let analyserNode = null;
+    let vadProcessor = null;
+    let vizRafId = null;
+    let lastProcessedTranscript = "";
+
+    // Raw 16kHz PCM capture & VAD buffers
+    let fullSessionPcm = [];
+    let phrasePcm = [];
+    let preSpeechRing = [];
+    let isSpeaking = false;
+    let silenceSamples = 0;
+    let speechSamples = 0;
+    let vadQueue = [];
+    let vadProcessing = false;
+
+    let toastTimer = null;
+
+    /* =====================================================================
+       TOAST NOTIFICATIONS (REPLACES alert())
+       ===================================================================== */
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      const text = document.getElementById("toast-text");
+      if (!toast || !text) return;
+      text.textContent = message;
+      toast.classList.remove("opacity-0", "translate-y-3");
+      toast.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-3");
+        toast.classList.remove("opacity-100", "translate-y-0");
+      }, 2800);
+    }
+
+    /* =====================================================================
+       THEME MANAGEMENT & WELCOME OVERLAY
+       ===================================================================== */
+    function applyThemeDom(themeName) {
+      const valid = ["emerald", "ocean", "pink"].includes(themeName) ? themeName : "emerald";
+      document.documentElement.setAttribute("data-theme", valid);
+      document.querySelectorAll(".theme-switch-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-theme-btn") === valid);
+      });
+    }
+
+    function previewTheme(themeName) {
+      applyThemeDom(themeName);
+    }
+
+    function setTheme(themeName) {
+      const valid = ["emerald", "ocean", "pink"].includes(themeName) ? themeName : "emerald";
+      currentTheme = valid;
+      safeSetStorage(STORAGE_KEYS.theme, valid);
+      safeSetStorage(STORAGE_KEYS.themeChosen, "true");
+      applyThemeDom(valid);
+      const labels = { emerald: "Emerald & Gold", ocean: "Ocean Blue", pink: "Pink" };
+      showToast(`Theme switched to ${labels[valid]}`);
+    }
+
+    function selectWelcomeTheme(themeName) {
+      setTheme(themeName);
+      const overlay = document.getElementById("theme-welcome-overlay");
+      if (overlay) {
+        overlay.classList.add("hidden-overlay");
+      }
+      if (activeTab === "flashcards" && askRangeEachTime) {
+        setTimeout(() => openPracticeRangeModal(), 260);
+      }
+    }
+
+    function openThemePicker() {
+      const overlay = document.getElementById("theme-welcome-overlay");
+      if (overlay) {
+        overlay.classList.remove("hidden-overlay");
+      }
+    }
+
+    /* =====================================================================
+       TAB NAVIGATION (FLASHCARDS / WATCH & LISTEN / VOICE TEST)
+       ===================================================================== */
+    function switchTab(tabName) {
+      if (!["flashcards", "video", "voice"].includes(tabName)) return;
+
+      if (activeTab === "video" && tabName !== "video") {
+        stopCinema();
+      }
+      if (activeTab === "voice" && tabName !== "voice" && voiceActive) {
+        stopVoiceEngines();
+      }
+
+      const prevTab = activeTab;
+      activeTab = tabName;
+
+      document.querySelectorAll(".view-section").forEach((sec) => {
+        sec.classList.add("hidden");
+      });
+      const targetSec = document.getElementById(`view-${tabName}`);
+      if (targetSec) targetSec.classList.remove("hidden");
+
+      document.querySelectorAll(".nav-tab").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-tab") === tabName);
+      });
+
+      if (tabName === "flashcards" && prevTab !== "flashcards" && askRangeEachTime) {
+        openPracticeRangeModal();
+      }
+      if (tabName === "video") {
+        renderCinemaSlide(false);
+      }
+    }
+
+    function launchVoiceTestWithPracticeRange() {
+      setVoiceRange(practiceRangeStart, practiceRangeEnd);
+      switchTab("voice");
+      showToast(`Voice Test set to Names #${practiceRangeStart}–#${practiceRangeEnd}`);
+    }
+
+    /* =====================================================================
+       REAL CLASSICAL ARABIC AUDIO ENGINE (WAQF FORM + VERCEL PROXY + FALLBACK)
+       ===================================================================== */
+    const apiKey = "";
+    const arabicAudioCache = new Map();
+    let activeAudioEl = null;
+    let activeAudioSession = 0;
+
+    async function callGeminiEndpoint(model, payload) {
+      const isHostedWeb = window.location.protocol === "https:" || window.location.hostname === "localhost";
+      if (isHostedWeb && !apiKey) {
+        try {
+          const proxyRes = await fetch("/api/gemini", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ model, payload })
+          });
+          if (proxyRes.ok) {
+            return await proxyRes.json();
+          }
+          if (proxyRes.status !== 404 && proxyRes.status !== 405) {
+            throw new Error(`Proxy HTTP ${proxyRes.status}`);
+          }
+        } catch (err) {
+          // Fall through to direct request when /api/gemini is not deployed
+        }
+      }
+
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+      const res = await fetch(apiUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) {
+        throw new Error(`Gemini HTTP ${res.status}`);
+      }
+      return await res.json();
+    }
+
+    /**
+     * Converts an Arabic Name into proper pause form (Waqf) for audio playback:
+     * strips trailing short vowel haraka (e.g. damma '-u' on Ar-Rahmanu -> Ar-Rahman)
+     * so the final consonant ends cleanly without voicing the final case ending.
+     */
+    function toWaqfArabic(arabicText) {
+      const text = (arabicText || "").trim();
+      if (!text) return "";
+      let stripped = text.replace(/[\u064B-\u0650]+$/, "");
+      if (/[\u0651\u0652\u0627\u0648\u064A\u0649]$/.test(stripped)) {
+        return stripped;
+      }
+      return stripped + "\u0652";
+    }
+
+    function pcm16ToWavBlob(pcmBytes, sampleRate = 24000, numChannels = 1) {
+      const dataLength = pcmBytes.byteLength;
+      const buffer = new ArrayBuffer(44 + dataLength);
+      const view = new DataView(buffer);
+
+      const writeStr = (offset, str) => {
+        for (let i = 0; i < str.length; i++) {
+          view.setUint8(offset + i, str.charCodeAt(i));
+        }
+      };
+
+      writeStr(0, "RIFF");
+      view.setUint32(4, 36 + dataLength, true);
+      writeStr(8, "WAVE");
+      writeStr(12, "fmt ");
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, numChannels, true);
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * numChannels * 2, true);
+      view.setUint16(32, numChannels * 2, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, "data");
+      view.setUint32(40, dataLength, true);
+
+      new Uint8Array(buffer, 44).set(pcmBytes);
+      return new Blob([buffer], { type: "audio/wav" });
+    }
+
+    function base64ToUint8Array(base64) {
+      const binary = atob(base64);
+      const bytes = new Uint8Array(binary.length);
+      for (let i = 0; i < binary.length; i++) {
+        bytes[i] = binary.charCodeAt(i);
+      }
+      return bytes;
+    }
+
+    async function fetchGeminiArabicAudio(item) {
+      if (arabicAudioCache.has(item.id)) {
+        return arabicAudioCache.get(item.id);
+      }
+
+      const waqfText = toWaqfArabic(item.arabic);
+      const payload = {
+        contents: [{
+          parts: [{
+            text: `Recite this single Name of Allah slowly, clearly, and reverently in Classical Arabic (Fusha) in pause form (waqf), without pronouncing the final vowel haraka: ${waqfText}`
+          }]
+        }],
+        generationConfig: {
+          responseModalities: ["AUDIO"],
+          speechConfig: {
+            voiceConfig: {
+              prebuiltVoiceConfig: { voiceName: "Orus" }
+            }
+          }
+        }
+      };
+
+      const data = await callGeminiEndpoint("gemini-2.5-flash-preview-tts", payload);
+      const inline = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData;
+      if (!inline || !inline.data) {
+        throw new Error("No audio payload returned");
+      }
+
+      const mime = inline.mimeType || "audio/L16;rate=24000";
+      const rateMatch = mime.match(/rate=(\d+)/i);
+      const sampleRate = rateMatch ? parseInt(rateMatch[1], 10) : 24000;
+      const bytes = base64ToUint8Array(inline.data);
+      const blob = mime.includes("wav") || mime.includes("mpeg") || mime.includes("mp3")
+        ? new Blob([bytes], { type: mime })
+        : pcm16ToWavBlob(bytes, sampleRate, 1);
+
+      const url = URL.createObjectURL(blob);
+      arabicAudioCache.set(item.id, url);
+      return url;
+    }
+
+    function prefetchUpcomingAudio(startIdx) {
+      for (let offset = 1; offset <= 2; offset++) {
+        const idx = startIdx + offset;
+        if (idx <= cinemaRangeEnd && NAMES[idx] && !arabicAudioCache.has(NAMES[idx].id)) {
+          fetchGeminiArabicAudio(NAMES[idx]).catch(() => {});
+        }
+      }
+    }
+
+    function stopAllArabicAudio() {
+      activeAudioSession++;
+      if (activeAudioEl) {
+        try {
+          activeAudioEl.onended = null;
+          activeAudioEl.onerror = null;
+          activeAudioEl.pause();
+          activeAudioEl.currentTime = 0;
+        } catch (e) {}
+        activeAudioEl = null;
+      }
+      if ("speechSynthesis" in window) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
+    }
+
+    function speakWithBrowserFallback(item, mySession, onComplete) {
+      if (!("speechSynthesis" in window)) {
+        if (onComplete) onComplete();
+        return;
+      }
+      try {
+        window.speechSynthesis.cancel();
+        const waqfText = toWaqfArabic(item.arabic);
+        const utter = new SpeechSynthesisUtterance(waqfText);
+        utter.lang = "ar-SA";
+        utter.rate = 0.85;
+
+        const voices = window.speechSynthesis.getVoices() || [];
+        const arabicVoice = voices.find((v) => /^ar/i.test(v.lang));
+        if (arabicVoice) utter.voice = arabicVoice;
+
+        utter.onend = () => {
+          if (mySession === activeAudioSession && onComplete) onComplete();
+        };
+        utter.onerror = () => {
+          if (mySession === activeAudioSession && onComplete) onComplete();
+        };
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        if (onComplete) onComplete();
+      }
+    }
+
+    async function speakArabicName(item, onComplete = null) {
+      if (!item) return;
+      stopAllArabicAudio();
+      const mySession = activeAudioSession;
+
+      const cinemaStatus = document.getElementById("cinema-audio-status");
+      if (cinemaStatus && activeTab === "video") {
+        cinemaStatus.textContent = "Loading Arabic Voice...";
+      }
+
+      try {
+        const audioUrl = await fetchGeminiArabicAudio(item);
+        if (mySession !== activeAudioSession) return;
+
+        const audio = new Audio(audioUrl);
+        activeAudioEl = audio;
+        if (cinemaStatus && activeTab === "video") {
+          cinemaStatus.textContent = "Reciting (Arabic)";
+        }
+
+        audio.onended = () => {
+          if (mySession !== activeAudioSession) return;
+          if (cinemaStatus && activeTab === "video") {
+            cinemaStatus.textContent = "Arabic Voice Ready";
+          }
+          if (onComplete) onComplete();
+        };
+        audio.onerror = () => {
+          if (mySession !== activeAudioSession) return;
+          speakWithBrowserFallback(item, mySession, onComplete);
+        };
+
+        await audio.play();
+      } catch (err) {
+        if (mySession !== activeAudioSession) return;
+        if (cinemaStatus && activeTab === "video") {
+          cinemaStatus.textContent = "Reciting (System Arabic)";
+        }
+        speakWithBrowserFallback(item, mySession, () => {
+          if (cinemaStatus && activeTab === "video") {
+            cinemaStatus.textContent = "Arabic Voice Ready";
+          }
+          if (onComplete) onComplete();
+        });
+      }
+    }
+
+    function speakCurrentCard() {
+      const item = deck[currentIndex];
+      if (item) speakArabicName(item);
+    }
+
+    /* =====================================================================
+       PRACTICE RANGE MODAL ("WHICH NAMES DO YOU WANT TO PRACTICE?")
+       ===================================================================== */
+    function openPracticeRangeModal() {
+      const modal = document.getElementById("practice-range-modal");
+      if (!modal) return;
+
+      const startInput = document.getElementById("range-start-input");
+      const endInput = document.getElementById("range-end-input");
+      const askBox = document.getElementById("ask-range-checkbox");
+
+      if (startInput) startInput.value = practiceRangeStart;
+      if (endInput) endInput.value = practiceRangeEnd;
+      if (askBox) askBox.checked = askRangeEachTime;
+
+      const wrongBtn = document.getElementById("btn-modal-wrong-only");
+      const wrongCountEl = document.getElementById("modal-wrong-count");
+      if (wrongBtn && wrongCountEl) {
+        wrongCountEl.textContent = wrongSet.size;
+        wrongBtn.classList.toggle("hidden", wrongSet.size === 0);
+      }
+
+      updateRangeModalPreview();
+      modal.classList.remove("hidden");
+    }
+
+    function closePracticeRangeModal() {
+      const modal = document.getElementById("practice-range-modal");
+      if (modal) modal.classList.add("hidden");
+    }
+
+    function normalizeRangeInputs() {
+      const startInput = document.getElementById("range-start-input");
+      const endInput = document.getElementById("range-end-input");
+      if (!startInput || !endInput) return { s: 1, e: 99 };
+
+      let s = parseInt(startInput.value, 10);
+      let e = parseInt(endInput.value, 10);
+      if (isNaN(s)) s = 1;
+      if (isNaN(e)) e = 99;
+      s = Math.max(1, Math.min(99, s));
+      e = Math.max(1, Math.min(99, e));
+      if (s > e) {
+        const tmp = s;
+        s = e;
+        e = tmp;
+      }
+      startInput.value = s;
+      endInput.value = e;
+      updateRangeModalPreview();
+      return { s, e };
+    }
+
+    function updateRangeModalPreview() {
+      const startInput = document.getElementById("range-start-input");
+      const endInput = document.getElementById("range-end-input");
+      const previewEl = document.getElementById("range-modal-preview");
+      const startBtn = document.getElementById("btn-start-practice-range");
+      if (!startInput || !endInput) return;
+
+      let s = Math.max(1, Math.min(99, parseInt(startInput.value, 10) || 1));
+      let e = Math.max(1, Math.min(99, parseInt(endInput.value, 10) || 99));
+      if (s > e) {
+        const tmp = s;
+        s = e;
+        e = tmp;
+      }
+
+      const first = NAMES[s - 1];
+      const last = NAMES[e - 1];
+      const count = e - s + 1;
+
+      if (previewEl && first && last) {
+        previewEl.textContent = `#${s} ${first.translit} — #${e} ${last.translit} (${count} ${count === 1 ? "name" : "names"})`;
+      }
+      if (startBtn) {
+        startBtn.textContent = `Start Practicing (#${s}–#${e})`;
+      }
+
+      const key = `${s}-${e}`;
+      document.querySelectorAll(".range-preset-btn").forEach((btn) => {
+        const match = btn.getAttribute("data-preset") === key;
+        btn.classList.toggle("theme-pill-active", match);
+        btn.classList.toggle("theme-btn-outline", !match);
+      });
+    }
+
+    function selectRangePreset(startNum, endNum) {
+      const startInput = document.getElementById("range-start-input");
+      const endInput = document.getElementById("range-end-input");
+      if (startInput) startInput.value = startNum;
+      if (endInput) endInput.value = endNum;
+      updateRangeModalPreview();
+    }
+
+    function toggleAskRangePref(checked) {
+      askRangeEachTime = !!checked;
+      safeSetStorage(STORAGE_KEYS.askRangeEachTime, String(askRangeEachTime));
+    }
+
+    function applyPracticeRangeFromModal() {
+      const { s, e } = normalizeRangeInputs();
+      practiceRangeStart = s;
+      practiceRangeEnd = e;
+      safeSetStorage(STORAGE_KEYS.rangeStart, String(s));
+      safeSetStorage(STORAGE_KEYS.rangeEnd, String(e));
+      cardFilter = "all";
+      closePracticeRangeModal();
+      updatePracticeRangeBanner();
+      updateAllStats();
+      buildDeck();
+      showToast(`Practicing Names #${s}–#${e}`);
+    }
+
+    function startWrongOnlyPractice() {
+      practiceRangeStart = 1;
+      practiceRangeEnd = 99;
+      safeSetStorage(STORAGE_KEYS.rangeStart, "1");
+      safeSetStorage(STORAGE_KEYS.rangeEnd, "99");
+      cardFilter = "wrong";
+      closePracticeRangeModal();
+      updatePracticeRangeBanner();
+      updateAllStats();
+      buildDeck();
+      showToast("Practicing your Wrong / Practice cards");
+    }
+
+    function resetPracticeRangeToAll() {
+      practiceRangeStart = 1;
+      practiceRangeEnd = 99;
+      safeSetStorage(STORAGE_KEYS.rangeStart, "1");
+      safeSetStorage(STORAGE_KEYS.rangeEnd, "99");
+      cardFilter = "all";
+      updatePracticeRangeBanner();
+      updateAllStats();
+      buildDeck();
+      showToast("Showing all 99 Names");
+    }
+
+    function updatePracticeRangeBanner() {
+      const first = NAMES[practiceRangeStart - 1];
+      const last = NAMES[practiceRangeEnd - 1];
+      const count = practiceRangeEnd - practiceRangeStart + 1;
+
+      const titleEl = document.getElementById("active-range-banner-title");
+      const subEl = document.getElementById("active-range-banner-sub");
+      const resetBtn = document.getElementById("btn-reset-range-all");
+      const filterAllLabel = document.getElementById("filter-label-all");
+      const cinemaBadge = document.getElementById("cinema-practice-badge");
+      const voiceBadge = document.getElementById("voice-practice-badge");
+
+      if (titleEl) {
+        titleEl.textContent = `Practicing Names #${practiceRangeStart}–#${practiceRangeEnd} (${count} ${count === 1 ? "card" : "cards"})`;
+      }
+      if (subEl && first && last) {
+        subEl.textContent = `${first.translit} → ${last.translit}`;
+      }
+      if (resetBtn) {
+        resetBtn.classList.toggle("hidden", practiceRangeStart === 1 && practiceRangeEnd === 99);
+      }
+      if (filterAllLabel) {
+        filterAllLabel.textContent = count === 99 ? "All 99" : `All in Range (${count})`;
+      }
+      const badgeText = `#${practiceRangeStart}–#${practiceRangeEnd}`;
+      if (cinemaBadge) cinemaBadge.textContent = badgeText;
+      if (voiceBadge) voiceBadge.textContent = badgeText;
+    }
+
+    function practiceNextSuggestedRange() {
+      const span = practiceRangeEnd - practiceRangeStart + 1;
+      const nextStart = Math.min(99, practiceRangeEnd + 1);
+      const nextEnd = Math.min(99, nextStart + span - 1);
+      practiceRangeStart = nextStart;
+      practiceRangeEnd = nextEnd;
+      safeSetStorage(STORAGE_KEYS.rangeStart, String(nextStart));
+      safeSetStorage(STORAGE_KEYS.rangeEnd, String(nextEnd));
+      cardFilter = "all";
+      updatePracticeRangeBanner();
+      updateAllStats();
+      buildDeck();
+      showToast(`Moved to Names #${nextStart}–#${nextEnd}!`);
+    }
+
+    /* =====================================================================
+       TAB 1: FLASHCARDS — PROGRESS, DECK BUILDING, 3D FLIP & SWIPE
+       ===================================================================== */
+    function saveProgress() {
+      safeSetStorage(STORAGE_KEYS.mastered, JSON.stringify([...masteredSet]));
+      safeSetStorage(STORAGE_KEYS.wrong, JSON.stringify([...wrongSet]));
+    }
+
+    function getRangeItems() {
+      return NAMES.filter((n) => n.id >= practiceRangeStart && n.id <= practiceRangeEnd);
+    }
+
+    function triggerPopAnimation(el) {
+      if (!el) return;
+      el.classList.remove("pop-count");
+      void el.offsetWidth;
+      el.classList.add("pop-count");
+    }
+
+    function updateAllStats(popTarget = null) {
+      document.querySelectorAll(".mastery-count-text").forEach((el) => {
+        el.textContent = masteredSet.size;
+      });
+
+      const rangeItems = getRangeItems();
+      const totalInRange = rangeItems.length || 1;
+      let mCount = 0;
+      let wCount = 0;
+      for (const item of rangeItems) {
+        if (masteredSet.has(item.id)) mCount++;
+        else if (wrongSet.has(item.id)) wCount++;
+      }
+      const uCount = Math.max(0, totalInRange - mCount - wCount);
+
+      const mEl = document.getElementById("dash-mastered-count");
+      const wEl = document.getElementById("dash-wrong-count");
+      const uEl = document.getElementById("dash-unreviewed-count");
+
+      if (mEl) mEl.textContent = mCount;
+      if (wEl) wEl.textContent = wCount;
+      if (uEl) uEl.textContent = uCount;
+
+      if (popTarget === "mastered") triggerPopAnimation(mEl);
+      if (popTarget === "wrong") triggerPopAnimation(wEl);
+
+      document.querySelectorAll(".dash-range-total").forEach((el) => {
+        el.textContent = `/ ${totalInRange}`;
+      });
+
+      const fmEl = document.getElementById("filter-count-mastered");
+      const fwEl = document.getElementById("filter-count-wrong");
+      const fuEl = document.getElementById("filter-count-unreviewed");
+      if (fmEl) fmEl.textContent = mCount;
+      if (fwEl) fwEl.textContent = wCount;
+      if (fuEl) fuEl.textContent = uCount;
+
+      const barM = document.getElementById("dash-bar-mastered");
+      const barW = document.getElementById("dash-bar-wrong");
+      if (barM) barM.style.width = `${(mCount / totalInRange) * 100}%`;
+      if (barW) barW.style.width = `${(wCount / totalInRange) * 100}%`;
+
+      document.querySelectorAll(".card-filter-btn").forEach((btn) => {
+        const active = btn.getAttribute("data-card-filter") === cardFilter;
+        btn.classList.toggle("theme-pill-active", active);
+        btn.classList.toggle("theme-btn-outline", !active);
+      });
+    }
+
+    function setCardFilter(filter) {
+      cardFilter = filter;
+      updateAllStats();
+      buildDeck();
+    }
+
+    function toggleShuffle() {
+      isShuffled = !isShuffled;
+      const lbl = document.getElementById("shuffle-label");
+      const btn = document.getElementById("btn-shuffle");
+      if (lbl) lbl.textContent = isShuffled ? "Shuffle: On" : "Shuffle: Off";
+      if (btn) {
+        btn.classList.toggle("theme-pill-active", isShuffled);
+        btn.classList.toggle("theme-btn-outline", !isShuffled);
+      }
+      buildDeck();
+    }
+
+    function setFrontMode(mode) {
+      frontMode = mode;
+      renderCard();
+    }
+
+    function jumpToInputNumber() {
+      const input = document.getElementById("jump-number-input");
+      if (!input) return;
+      const num = parseInt(input.value, 10);
+      if (isNaN(num) || num < 1 || num > 99) {
+        showToast("Enter a number between 1 and 99");
+        return;
+      }
+      if (num < practiceRangeStart || num > practiceRangeEnd) {
+        practiceRangeStart = 1;
+        practiceRangeEnd = 99;
+        updatePracticeRangeBanner();
+      }
+      if (cardFilter !== "all") {
+        cardFilter = "all";
+        updateAllStats();
+      }
+      isShuffled = false;
+      const lbl = document.getElementById("shuffle-label");
+      const btn = document.getElementById("btn-shuffle");
+      if (lbl) lbl.textContent = "Shuffle: Off";
+      if (btn) {
+        btn.classList.remove("theme-pill-active");
+        btn.classList.add("theme-btn-outline");
+      }
+      buildDeck(num);
+      input.value = "";
+    }
+
+    function showResetConfirm() {
+      const bar = document.getElementById("reset-confirm-bar");
+      if (bar) bar.classList.remove("hidden");
+    }
+
+    function hideResetConfirm() {
+      const bar = document.getElementById("reset-confirm-bar");
+      if (bar) bar.classList.add("hidden");
+    }
+
+    function confirmResetProgress() {
+      masteredSet.clear();
+      wrongSet.clear();
+      saveProgress();
+      hideResetConfirm();
+      cardFilter = "all";
+      updateAllStats();
+      buildDeck();
+      showToast("All flashcard progress has been reset.");
+    }
+
+    function buildDeck(targetId = null) {
+      let list = getRangeItems();
+      if (cardFilter === "mastered") {
+        list = list.filter((n) => masteredSet.has(n.id));
+      } else if (cardFilter === "wrong") {
+        list = list.filter((n) => wrongSet.has(n.id));
+      } else if (cardFilter === "unreviewed") {
+        list = list.filter((n) => !masteredSet.has(n.id) && !wrongSet.has(n.id));
+      }
+
+      if (isShuffled) {
+        list = [...list];
+        for (let i = list.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [list[i], list[j]] = [list[j], list[i]];
+        }
+      }
+
+      deck = list;
+      if (targetId !== null) {
+        const foundIdx = deck.findIndex((n) => n.id === targetId);
+        currentIndex = foundIdx >= 0 ? foundIdx : 0;
+      } else {
+        currentIndex = Math.min(currentIndex, Math.max(0, deck.length - 1));
+      }
+
+      isFlipped = false;
+      const inner = document.getElementById("flashcard-inner");
+      if (inner) {
+        inner.classList.add("no-transition");
+        inner.classList.remove("is-flipped");
+        void inner.offsetWidth;
+        inner.classList.remove("no-transition");
+      }
+
+      renderCard();
+    }
+
+    function renderCard() {
+      const deckWrap = document.getElementById("flashcard-deck-wrapper");
+      const emptyState = document.getElementById("flashcard-empty-state");
+      if (!deckWrap || !emptyState) return;
+
+      if (!deck.length) {
+        deckWrap.classList.add("hidden");
+        emptyState.classList.remove("hidden");
+
+        const titleEl = document.getElementById("empty-state-title");
+        const descEl = document.getElementById("empty-state-desc");
+        const nextBtn = document.getElementById("btn-empty-next-range");
+
+        const allRangeMastered = getRangeItems().every((n) => masteredSet.has(n.id));
+        if (allRangeMastered && (cardFilter === "unreviewed" || cardFilter === "wrong")) {
+          if (titleEl) titleEl.textContent = `Masha'Allah! Range #${practiceRangeStart}–#${practiceRangeEnd} Complete!`;
+          if (descEl) descEl.textContent = "You have mastered every Name in this range. Ready to continue to the next set?";
+          if (nextBtn) {
+            const hasMore = practiceRangeEnd < 99;
+            nextBtn.classList.toggle("hidden", !hasMore);
+            if (hasMore) {
+              const span = practiceRangeEnd - practiceRangeStart + 1;
+              const ns = practiceRangeEnd + 1;
+              const ne = Math.min(99, ns + span - 1);
+              nextBtn.textContent = `Practice Next Range (#${ns}–#${ne}) →`;
+            }
+          }
+        } else {
+          if (titleEl) titleEl.textContent = "No cards in this category yet";
+          if (descEl) descEl.textContent = "Grade flashcards as Mastered or Need Practice to organize your study deck, or switch back to All Names in your range.";
+          if (nextBtn) nextBtn.classList.add("hidden");
+        }
+        return;
+      }
+
+      deckWrap.classList.remove("hidden");
+      emptyState.classList.add("hidden");
+
+      const under1 = document.getElementById("deck-under-1");
+      const under2 = document.getElementById("deck-under-2");
+      if (under1) under1.style.opacity = deck.length > 1 ? "" : "0";
+      if (under2) under2.style.opacity = deck.length > 2 ? "" : "0";
+
+      const item = deck[currentIndex];
+      if (!item) return;
+
+      const posPill = document.getElementById("card-position-pill");
+      if (posPill) posPill.textContent = `Card ${currentIndex + 1} of ${deck.length}`;
+
+      const badge = document.getElementById("card-status-badge");
+      if (badge) {
+        if (masteredSet.has(item.id)) {
+          badge.textContent = "✓ Mastered";
+          badge.className = "px-3 py-1 rounded-full text-xs font-bold tracking-wide bg-emerald-600 text-white";
+        } else if (wrongSet.has(item.id)) {
+          badge.textContent = "✗ Need Practice";
+          badge.className = "px-3 py-1 rounded-full text-xs font-bold tracking-wide bg-rose-600 text-white";
+        } else {
+          badge.textContent = "Unreviewed";
+          badge.className = "px-3 py-1 rounded-full text-xs font-bold tracking-wide theme-secondary-bg theme-text-muted";
+        }
+      }
+
+      const frontContent = document.getElementById("card-front-content");
+      if (frontContent) {
+        if (frontMode === "arabic") {
+          frontContent.innerHTML = `
+            <div class="text-xs font-bold uppercase tracking-widest theme-text-muted mb-2">Name #${item.id}</div>
+            <div class="font-arabic text-6xl sm:text-7xl theme-primary-text drop-shadow-sm">${item.arabic}</div>
+            <div class="text-xs font-semibold theme-text-muted mt-3">Recall the transliteration &amp; meaning</div>
+          `;
+        } else if (frontMode === "meaning") {
+          frontContent.innerHTML = `
+            <div class="text-xs font-bold uppercase tracking-widest theme-text-muted mb-3">Name #${item.id} • Meaning</div>
+            <div class="font-display text-3xl sm:text-4xl font-bold theme-primary-text leading-snug max-w-md">${item.meaning}</div>
+            <div class="text-xs font-semibold theme-text-muted mt-4">Recall the Arabic Name</div>
+          `;
+        } else {
+          frontContent.innerHTML = `
+            <div class="number-medallion border-2" style="border-color: var(--accent);">
+              <div class="text-center">
+                <div class="text-[11px] font-bold uppercase tracking-widest theme-text-muted">Name</div>
+                <div class="font-display text-7xl sm:text-8xl font-bold theme-primary-text leading-none mt-1">${item.id}</div>
+              </div>
+            </div>
+            <p class="mt-5 text-sm font-semibold theme-text-muted">What is Name #${item.id} of Allah?</p>
+          `;
+        }
+      }
+
+      document.getElementById("card-back-number").textContent = `Name #${item.id} of 99`;
+      document.getElementById("card-back-arabic").textContent = item.arabic;
+      document.getElementById("card-back-translit").textContent = item.translit;
+      document.getElementById("card-back-meaning").textContent = item.meaning;
+      document.getElementById("card-back-reflection").textContent = item.reflection;
+    }
+
+    function flipCard() {
+      if (!deck.length || isAnimatingCard) return;
+      isFlipped = !isFlipped;
+      const inner = document.getElementById("flashcard-inner");
+      if (inner) inner.classList.toggle("is-flipped", isFlipped);
+    }
+
+    function triggerCardStamp(type) {
+      const stamp = document.getElementById("card-stamp");
+      if (!stamp) return;
+      stamp.classList.remove("show-stamp");
+      if (type === "mastered") {
+        stamp.textContent = "MASTERED ✓";
+        stamp.style.color = "#047857";
+        stamp.style.background = "rgba(236, 253, 245, 0.9)";
+      } else {
+        stamp.textContent = "PRACTICE ✗";
+        stamp.style.color = "#BE123C";
+        stamp.style.background = "rgba(255, 241, 242, 0.9)";
+      }
+      void stamp.offsetWidth;
+      stamp.classList.add("show-stamp");
+    }
+
+    function animateCardTransition(direction, onMidpoint) {
+      const motion = document.getElementById("flashcard-motion");
+      const inner = document.getElementById("flashcard-inner");
+      if (!motion || !inner || isAnimatingCard) return;
+
+      isAnimatingCard = true;
+      const outClass = direction === "next" ? "anim-out-left" : "anim-out-right";
+      const inClass = direction === "next" ? "anim-in-right" : "anim-in-left";
+
+      motion.classList.remove("anim-out-left", "anim-in-right", "anim-out-right", "anim-in-left");
+      motion.classList.add(outClass);
+
+      setTimeout(() => {
+        isFlipped = false;
+        inner.classList.add("no-transition");
+        inner.classList.remove("is-flipped");
+        onMidpoint();
+        void inner.offsetWidth;
+        inner.classList.remove("no-transition");
+
+        motion.classList.remove(outClass);
+        motion.classList.add(inClass);
+
+        setTimeout(() => {
+          motion.classList.remove(inClass);
+          isAnimatingCard = false;
+        }, 340);
+      }, 280);
+    }
+
+    function nextCard() {
+      if (!deck.length || isAnimatingCard) return;
+      if (deck.length === 1) {
+        isFlipped = false;
+        const inner = document.getElementById("flashcard-inner");
+        if (inner) inner.classList.remove("is-flipped");
+        return;
+      }
+      animateCardTransition("next", () => {
+        currentIndex = (currentIndex + 1) % deck.length;
+        renderCard();
+      });
+    }
+
+    function prevCard() {
+      if (!deck.length || isAnimatingCard) return;
+      if (deck.length === 1) return;
+      animateCardTransition("prev", () => {
+        currentIndex = (currentIndex - 1 + deck.length) % deck.length;
+        renderCard();
+      });
+    }
+
+    function gradeCurrentCard(status) {
+      if (!deck.length || isAnimatingCard) return;
+      const item = deck[currentIndex];
+      if (!item) return;
+
+      if (status === "mastered") {
+        masteredSet.add(item.id);
+        wrongSet.delete(item.id);
+      } else {
+        wrongSet.add(item.id);
+        masteredSet.delete(item.id);
+      }
+
+      saveProgress();
+      updateAllStats(status);
+      triggerCardStamp(status);
+
+      const shouldRemoveFromView =
+        (cardFilter === "unreviewed") ||
+        (cardFilter === "wrong" && status === "mastered") ||
+        (cardFilter === "mastered" && status === "wrong");
+
+      animateCardTransition("next", () => {
+        if (shouldRemoveFromView) {
+          deck.splice(currentIndex, 1);
+          if (currentIndex >= deck.length) currentIndex = 0;
+        } else if (deck.length > 1) {
+          currentIndex = (currentIndex + 1) % deck.length;
+        }
+        renderCard();
+      });
+    }
+
+    function setupFlashcardInteractions() {
+      document.addEventListener("keydown", (e) => {
+        if (activeTab !== "flashcards") return;
+        const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
+        if (tag === "input" || tag === "textarea" || tag === "select") return;
+        const modal = document.getElementById("practice-range-modal");
+        if (modal && !modal.classList.contains("hidden")) return;
+
+        if (e.code === "Space") {
+          e.preventDefault();
+          flipCard();
+        } else if (e.key === "ArrowRight") {
+          e.preventDefault();
+          nextCard();
+        } else if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          prevCard();
+        } else if (e.key === "1") {
+          gradeCurrentCard("wrong");
+        } else if (e.key === "2") {
+          gradeCurrentCard("mastered");
+        }
+      });
+
+      const scene = document.getElementById("flashcard-scene");
+      if (scene) {
+        let touchStartX = 0;
+        let touchStartY = 0;
+        scene.addEventListener("touchstart", (e) => {
+          if (e.touches.length === 1) {
+            touchStartX = e.touches[0].clientX;
+            touchStartY = e.touches[0].clientY;
+          }
+        }, { passive: true });
+        scene.addEventListener("touchend", (e) => {
+          if (e.changedTouches.length === 1) {
+            const dx = e.changedTouches[0].clientX - touchStartX;
+            const dy = e.changedTouches[0].clientY - touchStartY;
+            if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+              if (dx < 0) nextCard();
+              else prevCard();
+            }
+          }
+        }, { passive: true });
+      }
+    }
+
+    /* =====================================================================
+       TAB 2: WATCH & LISTEN (CINEMATIC VISUAL PLAYER)
+       ===================================================================== */
+    function renderCinemaSlide(shouldSpeak = false) {
+      const item = NAMES[cinemaIndex];
+      if (!item) return;
+
+      const content = document.getElementById("cinema-content");
+      if (content) {
+        content.classList.remove("cinema-animate");
+        void content.offsetWidth;
+        content.classList.add("cinema-animate");
+      }
+
+      document.getElementById("cinema-pill").textContent = `Name #${item.id} of 99`;
+      document.getElementById("cinema-arabic").textContent = item.arabic;
+      document.getElementById("cinema-translit").textContent = item.translit;
+      document.getElementById("cinema-meaning").textContent = item.meaning;
+      document.getElementById("cinema-reflection").textContent = item.reflection;
+
+      const slider = document.getElementById("cinema-slider");
+      if (slider) slider.value = item.id;
+
+      document.getElementById("cinema-scrubber-label").textContent = `#${item.id} — ${item.translit}`;
+      document.getElementById("cinema-range-label").textContent = `Range: Names ${cinemaRangeStart + 1}–${cinemaRangeEnd + 1}`;
+
+      if (shouldSpeak) {
+        clearTimeout(cinemaTimer);
+        prefetchUpcomingAudio(cinemaIndex);
+        speakArabicName(item, () => {
+          if (!cinemaPlaying) return;
+          cinemaTimer = setTimeout(() => {
+            if (!cinemaPlaying) return;
+            if (cinemaRepeatOne) {
+              renderCinemaSlide(true);
+            } else {
+              cinemaIndex = cinemaIndex >= cinemaRangeEnd ? cinemaRangeStart : cinemaIndex + 1;
+              renderCinemaSlide(true);
+            }
+          }, cinemaDelaySec * 1000);
+        });
+      }
+    }
+
+    function updateCinemaPlayUI() {
+      const icon = document.getElementById("cinema-play-icon");
+      const label = document.getElementById("cinema-play-label");
+      const status = document.getElementById("cinema-play-status");
+      if (cinemaPlaying) {
+        if (icon) icon.innerHTML = `<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>`;
+        if (label) label.textContent = "Pause";
+        if (status) status.textContent = "Playing";
+      } else {
+        if (icon) icon.innerHTML = `<polygon points="6 4 20 12 6 20 6 4"/>`;
+        if (label) label.textContent = "Play";
+        if (status) status.textContent = "Paused";
+      }
+    }
+
+    function toggleCinemaPlay() {
+      cinemaPlaying = !cinemaPlaying;
+      updateCinemaPlayUI();
+      if (cinemaPlaying) {
+        renderCinemaSlide(true);
+      } else {
+        clearTimeout(cinemaTimer);
+        stopAllArabicAudio();
+      }
+    }
+
+    function stopCinema() {
+      cinemaPlaying = false;
+      clearTimeout(cinemaTimer);
+      stopAllArabicAudio();
+      updateCinemaPlayUI();
+    }
+
+    function cinemaNext() {
+      clearTimeout(cinemaTimer);
+      cinemaIndex = cinemaIndex >= cinemaRangeEnd ? cinemaRangeStart : cinemaIndex + 1;
+      renderCinemaSlide(cinemaPlaying);
+    }
+
+    function cinemaPrev() {
+      clearTimeout(cinemaTimer);
+      cinemaIndex = cinemaIndex <= cinemaRangeStart ? cinemaRangeEnd : cinemaIndex - 1;
+      renderCinemaSlide(cinemaPlaying);
+    }
+
+    function scrubCinema(val) {
+      clearTimeout(cinemaTimer);
+      const id = Math.max(1, Math.min(99, parseInt(val, 10) || 1));
+      cinemaIndex = id - 1;
+      if (cinemaIndex < cinemaRangeStart || cinemaIndex > cinemaRangeEnd) {
+        cinemaRangeStart = 0;
+        cinemaRangeEnd = 98;
+      }
+      renderCinemaSlide(cinemaPlaying);
+    }
+
+    function replayCinemaAudio() {
+      const item = NAMES[cinemaIndex];
+      if (!item) return;
+      clearTimeout(cinemaTimer);
+      if (cinemaPlaying) {
+        renderCinemaSlide(true);
+      } else {
+        speakArabicName(item);
+      }
+    }
+
+    function toggleCinemaRepeat() {
+      cinemaRepeatOne = !cinemaRepeatOne;
+      const lbl = document.getElementById("cinema-repeat-label");
+      const btn = document.getElementById("btn-cinema-repeat");
+      if (lbl) lbl.textContent = cinemaRepeatOne ? "Repeat One: On" : "Repeat One: Off";
+      if (btn) {
+        btn.classList.toggle("theme-pill-active", cinemaRepeatOne);
+        btn.classList.toggle("theme-btn-outline", !cinemaRepeatOne);
+      }
+    }
+
+    function setCinemaDelay(val) {
+      cinemaDelaySec = parseFloat(val) || 2.5;
+      const el = document.getElementById("cinema-delay-val");
+      if (el) el.textContent = `${cinemaDelaySec}s`;
+    }
+
+    function setCinemaRange(startNum, endNum, btnEl = null) {
+      clearTimeout(cinemaTimer);
+      cinemaRangeStart = Math.max(0, Math.min(98, startNum - 1));
+      cinemaRangeEnd = Math.max(cinemaRangeStart, Math.min(98, endNum - 1));
+      cinemaIndex = cinemaRangeStart;
+
+      if (btnEl) {
+        document.querySelectorAll(".cinema-range-btn").forEach((b) => {
+          b.classList.remove("theme-pill-active");
+          b.classList.add("theme-btn-outline");
+        });
+        btnEl.classList.add("theme-pill-active");
+        btnEl.classList.remove("theme-btn-outline");
+      }
+
+      renderCinemaSlide(cinemaPlaying);
+      showToast(`Watch & Listen set to Names #${startNum}–#${endNum}`);
+    }
+
+    /* =====================================================================
+       TAB 3: VOICE TEST — REAL MIC PCM + VAD + GEMINI AUDIO RECOGNITION
+       ===================================================================== */
+    function setVoiceStatus(statusText, state = "idle") {
+      const micDot = document.getElementById("voice-mic-dot");
+      const micStatus = document.getElementById("voice-mic-status");
+      const micBadge = document.getElementById("voice-mic-badge");
+      if (micStatus) micStatus.textContent = statusText;
+      if (!micDot || !micBadge) return;
+
+      micBadge.classList.remove("mic-recording-pulse");
+      if (state === "listening") {
+        micDot.className = "w-2.5 h-2.5 rounded-full bg-emerald-500";
+        micBadge.classList.add("mic-recording-pulse");
+      } else if (state === "speaking") {
+        micDot.className = "w-2.5 h-2.5 rounded-full bg-rose-600";
+        micBadge.classList.add("mic-recording-pulse");
+      } else if (state === "checking") {
+        micDot.className = "w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse";
+      } else if (state === "error") {
+        micDot.className = "w-2.5 h-2.5 rounded-full bg-amber-500";
+      } else {
+        micDot.className = "w-2.5 h-2.5 rounded-full bg-slate-400";
+      }
+    }
+
+    function downsampleTo16kInt16(float32Buffer, inputSampleRate) {
+      const targetRate = 16000;
+      if (inputSampleRate === targetRate) {
+        const out = new Int16Array(float32Buffer.length);
+        for (let i = 0; i < float32Buffer.length; i++) {
+          const s = Math.max(-1, Math.min(1, float32Buffer[i]));
+          out[i] = s < 0 ? s * 0x8000 : s * 0x7FFF;
+        }
+        return out;
+      }
+      const ratio = inputSampleRate / targetRate;
+      const newLen = Math.max(1, Math.round(float32Buffer.length / ratio));
+      const result = new Int16Array(newLen);
+      let offsetResult = 0;
+      let offsetBuffer = 0;
+      while (offsetResult < newLen) {
+        const nextOffsetBuffer = Math.min(float32Buffer.length, Math.round((offsetResult + 1) * ratio));
+        let accum = 0;
+        let count = 0;
+        for (let i = offsetBuffer; i < nextOffsetBuffer; i++) {
+          accum += float32Buffer[i];
+          count++;
+        }
+        const avg = count > 0 ? accum / count : 0;
+        const clamped = Math.max(-1, Math.min(1, avg));
+        result[offsetResult] = clamped < 0 ? clamped * 0x8000 : clamped * 0x7FFF;
+        offsetResult++;
+        offsetBuffer = nextOffsetBuffer;
+      }
+      return result;
+    }
+
+    function concatInt16Arrays(chunks) {
+      let total = 0;
+      for (const c of chunks) total += c.length;
+      const merged = new Int16Array(total);
+      let offset = 0;
+      for (const c of chunks) {
+        merged.set(c, offset);
+        offset += c.length;
+      }
+      return merged;
+    }
+
+    function encodeWavFromInt16(int16Samples, sampleRate = 16000) {
+      const pcmBytes = new Uint8Array(int16Samples.buffer, int16Samples.byteOffset, int16Samples.byteLength);
+      return pcm16ToWavBlob(pcmBytes, sampleRate, 1);
+    }
+
+    function blobToBase64(blob) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onloadend = () => {
+          const dataUrl = reader.result || "";
+          resolve(String(dataUrl).split(",")[1] || "");
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(blob);
+      });
+    }
+
+    function normalizePhonetic(raw) {
+      let s = (raw || "").toLowerCase().replace(/[^a-z\s'-]/g, " ").replace(/[-']/g, " ").trim();
+      const prefixes = /^(?:the|a|an|al|ar|as|ash|at|ad|az|an|el|ul|all|are|our|ya|oh)\s+/;
+      while (prefixes.test(s)) {
+        s = s.replace(prefixes, "");
+      }
+      s = s.replace(/\s+/g, "");
+      if (s.length > 5 && /^(al|ar|as|at|ad|az|el|ul)/.test(s)) {
+        s = s.slice(2);
+      }
+      s = s
+        .replace(/ph/g, "f")
+        .replace(/dh|th/g, "z")
+        .replace(/kh/g, "h")
+        .replace(/gh/g, "g")
+        .replace(/[qc]/g, "k")
+        .replace(/ee|ie|ey|y/g, "i")
+        .replace(/oo|ou|w/g, "u")
+        .replace(/aa/g, "a")
+        .replace(/(.)\1+/g, "$1");
+      return s;
+    }
+
+    function levenshtein(a, b) {
+      const m = a.length, n = b.length;
+      if (m === 0) return n;
+      if (n === 0) return m;
+      const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+      for (let i = 0; i <= m; i++) dp[i][0] = i;
+      for (let j = 0; j <= n; j++) dp[0][j] = j;
+      for (let i = 1; i <= m; i++) {
+        for (let j = 1; j <= n; j++) {
+          const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+          dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+        }
+      }
+      return dp[m][n];
+    }
+
+    function similarityScore(a, b) {
+      if (!a || !b) return 0;
+      if (a === b) return 1;
+      return 1 - levenshtein(a, b) / Math.max(a.length, b.length);
+    }
+
+    function scoreItemAgainstSpoken(item, spokenRaw) {
+      const normSpoken = normalizePhonetic(spokenRaw);
+      if (normSpoken.length < 2) return 0;
+
+      const candidates = [item.translit, ...(item.aliases || [])].map(normalizePhonetic).filter(Boolean);
+      let best = 0;
+      for (const cand of candidates) {
+        if (normSpoken === cand) return 1;
+        if (normSpoken.includes(cand) && cand.length >= 4) {
+          best = Math.max(best, 0.94);
+        }
+        best = Math.max(best, similarityScore(normSpoken, cand));
+      }
+      return best;
+    }
+
+    function playSuccessChime() {
+      try {
+        const ctx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+        audioCtx = ctx;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(587.33, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(880, ctx.currentTime + 0.14);
+        gain.gain.setValueAtTime(0.08, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.28);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.28);
+      } catch (e) {}
+    }
+
+    function setVoiceRange(startNum, endNum) {
+      voiceRangeStart = Math.max(1, Math.min(99, startNum));
+      voiceRangeEnd = Math.max(voiceRangeStart, Math.min(99, endNum));
+      document.getElementById("voice-start-input").value = voiceRangeStart;
+      document.getElementById("voice-end-input").value = voiceRangeEnd;
+
+      const key = `${voiceRangeStart}-${voiceRangeEnd}`;
+      document.querySelectorAll(".voice-preset-btn").forEach((btn) => {
+        const match = btn.getAttribute("data-vpreset") === key;
+        btn.classList.toggle("theme-pill-active", match);
+        btn.classList.toggle("theme-btn-outline", !match);
+      });
+    }
+
+    function syncVoiceRangeFromInputs() {
+      const s = parseInt(document.getElementById("voice-start-input").value, 10) || 1;
+      const e = parseInt(document.getElementById("voice-end-input").value, 10) || 20;
+      setVoiceRange(Math.min(s, e), Math.max(s, e));
+    }
+
+    function setVoiceMode(mode) {
+      voiceMode = mode;
+      document.querySelectorAll(".voice-mode-btn").forEach((btn) => {
+        const active = btn.getAttribute("data-vmode") === mode;
+        btn.classList.toggle("theme-pill-active", active);
+        btn.classList.toggle("theme-btn-outline", !active);
+      });
+    }
+
+    async function startVoiceTest(customList = null) {
+      stopVoiceEngines();
+      stopAllArabicAudio();
+
+      voiceQueue = customList
+        ? [...customList]
+        : NAMES.filter((n) => n.id >= voiceRangeStart && n.id <= voiceRangeEnd);
+
+      if (!voiceQueue.length) {
+        showToast("Please select a valid range of names.");
+        return;
+      }
+
+      voiceSessionId++;
+      voiceIdx = 0;
+      voiceResults = [];
+      voiceActive = true;
+      voiceAwaitingCorrectionAction = false;
+      usingSpeechFallback = false;
+      lastProcessedTranscript = "";
+
+      fullSessionPcm = [];
+      phrasePcm = [];
+      preSpeechRing = [];
+      isSpeaking = false;
+      silenceSamples = 0;
+      speechSamples = 0;
+      vadQueue = [];
+      vadProcessing = false;
+
+      if (recordedAudioUrl) {
+        URL.revokeObjectURL(recordedAudioUrl);
+        recordedAudioUrl = null;
+      }
+
+      document.getElementById("voice-mic-error").classList.add("hidden");
+      document.getElementById("voice-results-panel").classList.add("hidden");
+      document.getElementById("voice-playback-box").classList.add("hidden");
+      document.getElementById("voice-live-stage").classList.remove("hidden");
+      document.getElementById("voice-revealed-wrapper").classList.remove("hidden");
+      document.getElementById("voice-revealed-grid").innerHTML = "";
+      document.getElementById("voice-correction-alert").classList.add("hidden");
+      document.getElementById("voice-live-transcript").textContent = "Listening — speak now...";
+
+      document.getElementById("btn-voice-start").classList.add("hidden");
+      document.getElementById("btn-voice-stop").classList.remove("hidden");
+      document.getElementById("btn-voice-check-now").classList.remove("hidden");
+      document.getElementById("btn-voice-skip").classList.remove("hidden");
+
+      updateVoiceLiveTargetUI();
+      await startVoiceAudioEngine(voiceSessionId);
+    }
+
+    function updateVoiceLiveTargetUI() {
+      const expected = voiceQueue[voiceIdx];
+      if (!expected) return;
+
+      document.getElementById("voice-expected-pill").textContent = `Say Name #${expected.id}`;
+      document.getElementById("voice-progress-text").textContent = `${voiceIdx} of ${voiceQueue.length} completed`;
+
+      const correctCount = voiceResults.filter((r) => r.status === "correct").length;
+      const missedCount = voiceResults.filter((r) => r.status === "missed").length;
+      document.getElementById("voice-score-live").textContent = `✓ ${correctCount} Correct • ✗ ${missedCount} Corrected`;
+
+      const hintBox = document.getElementById("voice-prompt-hint");
+      if (voiceMode === "prompt") {
+        hintBox.classList.remove("hidden");
+        document.getElementById("voice-prompt-meaning").textContent = expected.meaning;
+      } else {
+        hintBox.classList.add("hidden");
+      }
+    }
+
+    async function startVoiceAudioEngine(mySession) {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        const errBox = document.getElementById("voice-mic-error");
+        const errTxt = document.getElementById("voice-mic-error-text");
+        if (errBox && errTxt) {
+          errTxt.textContent = "Your browser does not support microphone capture here. You can still type transliterations in the box below!";
+          errBox.classList.remove("hidden");
+        }
+        setVoiceStatus("Mic unavailable — Use typing box", "error");
+        return;
+      }
+
+      try {
+        setVoiceStatus("Requesting microphone...", "checking");
+        mediaStream = await navigator.mediaDevices.getUserMedia({
+          audio: {
+            echoCancellation: true,
+            noiseSuppression: true,
+            autoGainControl: true
+          }
+        });
+
+        if (!voiceActive || mySession !== voiceSessionId) {
+          mediaStream.getTracks().forEach((t) => t.stop());
+          return;
+        }
+
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        micAudioCtx = new AudioContextClass();
+        if (micAudioCtx.state === "suspended") {
+          await micAudioCtx.resume();
+        }
+
+        const source = micAudioCtx.createMediaStreamSource(mediaStream);
+        analyserNode = micAudioCtx.createAnalyser();
+        analyserNode.fftSize = 64;
+        source.connect(analyserNode);
+
+        vadProcessor = micAudioCtx.createScriptProcessor(4096, 1, 1);
+        const zeroGain = micAudioCtx.createGain();
+        zeroGain.gain.value = 0;
+
+        const inputRate = micAudioCtx.sampleRate || 48000;
+        const PRE_RING_MAX_SAMPLES = 4000;
+        const SILENCE_FLUSH_SAMPLES = 13600;
+        const MAX_PHRASE_SAMPLES = 60800;
+        const MIN_PHRASE_SAMPLES = 4800;
+        const RMS_THRESHOLD = 0.015;
+
+        vadProcessor.onaudioprocess = (event) => {
+          if (!voiceActive || mySession !== voiceSessionId) return;
+          const input = event.inputBuffer.getChannelData(0);
+
+          let sumSq = 0;
+          for (let i = 0; i < input.length; i++) {
+            sumSq += input[i] * input[i];
+          }
+          const rms = Math.sqrt(sumSq / input.length);
+          const pcm16 = downsampleTo16kInt16(input, inputRate);
+
+          fullSessionPcm.push(pcm16);
+
+          if (voiceAwaitingCorrectionAction || usingSpeechFallback) {
+            return;
+          }
+
+          if (rms > RMS_THRESHOLD) {
+            if (!isSpeaking) {
+              isSpeaking = true;
+              silenceSamples = 0;
+              speechSamples = 0;
+              phrasePcm = [...preSpeechRing, pcm16];
+              preSpeechRing = [];
+              setVoiceStatus("Hearing your voice...", "speaking");
+            } else {
+              phrasePcm.push(pcm16);
+              silenceSamples = 0;
+            }
+            speechSamples += pcm16.length;
+
+            if (speechSamples >= MAX_PHRASE_SAMPLES) {
+              enqueuePhraseForAnalysis(mySession);
+            }
+          } else {
+            if (isSpeaking) {
+              phrasePcm.push(pcm16);
+              silenceSamples += pcm16.length;
+              speechSamples += pcm16.length;
+
+              if (silenceSamples >= SILENCE_FLUSH_SAMPLES) {
+                if (speechSamples >= MIN_PHRASE_SAMPLES) {
+                  enqueuePhraseForAnalysis(mySession);
+                } else {
+                  resetPhraseBuffer();
+                  setVoiceStatus("Listening — speak now...", "listening");
+                }
+              }
+            } else {
+              preSpeechRing.push(pcm16);
+              let ringLen = preSpeechRing.reduce((acc, c) => acc + c.length, 0);
+              while (ringLen > PRE_RING_MAX_SAMPLES && preSpeechRing.length > 1) {
+                ringLen -= preSpeechRing.shift().length;
+              }
+            }
+          }
+        };
+
+        source.connect(vadProcessor);
+        vadProcessor.connect(zeroGain);
+        zeroGain.connect(micAudioCtx.destination);
+
+        const bars = document.querySelectorAll("#voice-visualizer .viz-bar");
+        const dataArray = new Uint8Array(analyserNode.frequencyBinCount);
+        const animateBars = () => {
+          if (!voiceActive || !analyserNode || mySession !== voiceSessionId) return;
+          analyserNode.getByteFrequencyData(dataArray);
+          bars.forEach((bar, i) => {
+            const val = dataArray[i * 2 + 1] || 0;
+            bar.style.height = `${Math.max(6, Math.min(30, (val / 255) * 34))}px`;
+          });
+          vizRafId = requestAnimationFrame(animateBars);
+        };
+        animateBars();
+
+        setVoiceStatus("Listening — speak now...", "listening");
+      } catch (err) {
+        const errBox = document.getElementById("voice-mic-error");
+        const errTxt = document.getElementById("voice-mic-error-text");
+        if (errBox && errTxt) {
+          errTxt.textContent = "Microphone access was denied or unavailable. Click the lock/mic icon in your browser address bar to allow microphone access, then press Start Voice Test again—or type transliterations below.";
+          errBox.classList.remove("hidden");
+        }
+        setVoiceStatus("Mic blocked — Use typing box", "error");
+        showToast("Microphone permission needed. You can also type transliterations below.");
+      }
+    }
+
+    function resetPhraseBuffer() {
+      isSpeaking = false;
+      phrasePcm = [];
+      silenceSamples = 0;
+      speechSamples = 0;
+    }
+
+    function enqueuePhraseForAnalysis(mySession) {
+      const merged = concatInt16Arrays(phrasePcm);
+      resetPhraseBuffer();
+      if (merged.length < 3200) return;
+      const wavBlob = encodeWavFromInt16(merged, 16000);
+      vadQueue.push({ wavBlob, sessionId: mySession });
+      processVadQueue();
+    }
+
+    function flushCurrentVoicePhrase(userTriggered = false) {
+      if (!voiceActive) return;
+      if (phrasePcm.length > 0) {
+        enqueuePhraseForAnalysis(voiceSessionId);
+      } else if (fullSessionPcm.length > 0 && userTriggered) {
+        const recent = fullSessionPcm.slice(-16);
+        const merged = concatInt16Arrays(recent);
+        if (merged.length >= 3200) {
+          const wavBlob = encodeWavFromInt16(merged, 16000);
+          vadQueue.push({ wavBlob, sessionId: voiceSessionId });
+          processVadQueue();
+        } else {
+          showToast("Speak a Name first, then click Check!");
+        }
+      } else if (userTriggered) {
+        showToast("Speak a Name first, then click Check!");
+      }
+    }
+
+    async function processVadQueue() {
+      if (vadProcessing || !vadQueue.length) return;
+      vadProcessing = true;
+
+      while (vadQueue.length > 0 && voiceActive) {
+        const item = vadQueue.shift();
+        if (item.sessionId !== voiceSessionId || voiceAwaitingCorrectionAction) continue;
+
+        setVoiceStatus("Checking with AI...", "checking");
+        try {
+          const base64Wav = await blobToBase64(item.wavBlob);
+          if (!voiceActive || item.sessionId !== voiceSessionId) break;
+          await analyzePhraseWithGemini(base64Wav, item.sessionId);
+        } catch (err) {
+          if (voiceActive && item.sessionId === voiceSessionId && !usingSpeechFallback) {
+            usingSpeechFallback = true;
+            startSpeechRecognitionFallback();
+          }
+        }
+      }
+
+      vadProcessing = false;
+      if (voiceActive && !isSpeaking && !usingSpeechFallback) {
+        setVoiceStatus("Listening — speak now...", "listening");
+      }
+    }
+
+    async function analyzePhraseWithGemini(base64Wav, mySession) {
+      const expected = voiceQueue[voiceIdx];
+      if (!expected) return;
+
+      const minId = Math.max(1, voiceRangeStart - 2);
+      const maxId = Math.min(99, voiceRangeEnd + 2);
+      const refList = NAMES
+        .filter((n) => n.id >= minId && n.id <= maxId)
+        .map((n) => `${n.id}:${n.translit}`)
+        .join(", ");
+
+      const promptText = `Listen carefully to this audio recording of a user reciting the 99 Names of Allah in English transliteration or Arabic (accept casual English pronunciation like 'Rahman', 'Rahim', 'Malik', 'Quddus', 'Salam', with or without 'Al-'/'Ar-').
+Reference Names: ${refList}
+Currently expected next Name is #${expected.id} (${expected.translit}).
+Return JSON ONLY with this exact schema:
+{"transcript": "exact words heard", "detectedIds": [integer IDs 1-99 in the order spoken], "isNoise": boolean}`;
+
+      const payload = {
+        contents: [{
+          role: "user",
+          parts: [
+            { text: promptText },
+            { inlineData: { mimeType: "audio/wav", data: base64Wav } }
+          ]
+        }],
+        generationConfig: {
+          responseMimeType: "application/json",
+          temperature: 0.1
+        }
+      };
+
+      const result = await callGeminiEndpoint("gemini-2.5-flash", payload);
+      if (!voiceActive || mySession !== voiceSessionId) return;
+
+      const rawJson = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!rawJson) return;
+
+      let parsed;
+      try {
+        parsed = JSON.parse(rawJson);
+      } catch (e) {
+        return;
+      }
+
+      const transcript = (parsed.transcript || "").trim();
+      const detectedIds = Array.isArray(parsed.detectedIds)
+        ? parsed.detectedIds.map((id) => parseInt(id, 10)).filter((id) => id >= 1 && id <= 99)
+        : [];
+      const isNoise = !!parsed.isNoise;
+
+      if (isNoise || (!detectedIds.length && !transcript)) {
+        return;
+      }
+
+      if (transcript) {
+        document.getElementById("voice-live-transcript").textContent = `"${transcript}"`;
+      }
+
+      if (detectedIds.length > 0) {
+        for (const spokenId of detectedIds) {
+          if (!voiceActive || voiceAwaitingCorrectionAction) break;
+          const currentExpected = voiceQueue[voiceIdx];
+          if (!currentExpected) break;
+
+          if (spokenId === currentExpected.id) {
+            setVoiceStatus(`Detected: ${currentExpected.translit} ✓`, "listening");
+            handleVoiceMatchSuccess(currentExpected, transcript || currentExpected.translit);
+          } else {
+            const saidOther = NAMES.find((n) => n.id === spokenId) || null;
+            showVoiceCorrection(currentExpected, saidOther, transcript || (saidOther ? saidOther.translit : ""));
+            break;
+          }
+        }
+      } else if (transcript.length >= 2) {
+        evaluateSpokenText(transcript, true);
+      }
+    }
+
+    function startSpeechRecognitionFallback() {
+      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRec) {
+        setVoiceStatus("Offline — Use typing box below", "error");
+        return;
+      }
+      try {
+        speechRec = new SpeechRec();
+        speechRec.lang = "en-US";
+        speechRec.continuous = true;
+        speechRec.interimResults = true;
+        speechRec.maxAlternatives = 3;
+
+        speechRec.onstart = () => {
+          setVoiceStatus("Listening (Browser Fallback)...", "listening");
+        };
+
+        speechRec.onresult = (event) => {
+          if (!voiceActive || voiceAwaitingCorrectionAction) return;
+          let interim = "";
+          for (let i = event.resultIndex; i < event.results.length; i++) {
+            const res = event.results[i];
+            const text = res[0].transcript.trim();
+            if (res.isFinal) {
+              document.getElementById("voice-live-transcript").textContent = `"${text}"`;
+              evaluateSpokenText(text, true);
+            } else {
+              interim += text + " ";
+            }
+          }
+          if (interim.trim()) {
+            document.getElementById("voice-live-transcript").textContent = `"${interim.trim()}"`;
+            evaluateSpokenText(interim.trim(), false);
+          }
+        };
+
+        speechRec.onend = () => {
+          if (voiceActive && usingSpeechFallback) {
+            try { speechRec.start(); } catch (e) {}
+          }
+        };
+
+        speechRec.start();
+      } catch (e) {}
+    }
+
+    function evaluateSpokenText(rawText, isFinal) {
+      if (!voiceActive || voiceAwaitingCorrectionAction) return;
+      const expected = voiceQueue[voiceIdx];
+      if (!expected) return;
+
+      const cleaned = rawText.trim();
+      if (!cleaned || cleaned === lastProcessedTranscript) return;
+
+      const words = cleaned.split(/\s+/);
+      const chunksToTest = [cleaned];
+      if (words.length > 1) {
+        chunksToTest.push(words[words.length - 1]);
+        chunksToTest.push(words.slice(-2).join(" "));
+      }
+
+      let expectedScore = 0;
+      for (const chunk of chunksToTest) {
+        expectedScore = Math.max(expectedScore, scoreItemAgainstSpoken(expected, chunk));
+      }
+
+      const matchThreshold = isFinal ? 0.68 : 0.80;
+      if (expectedScore >= matchThreshold) {
+        lastProcessedTranscript = cleaned;
+        handleVoiceMatchSuccess(expected, cleaned);
+        return;
+      }
+
+      if (isFinal) {
+        let bestOther = null;
+        let bestOtherScore = 0;
+        for (const candidate of NAMES) {
+          if (candidate.id === expected.id) continue;
+          let sc = 0;
+          for (const chunk of chunksToTest) {
+            sc = Math.max(sc, scoreItemAgainstSpoken(candidate, chunk));
+          }
+          if (sc > bestOtherScore) {
+            bestOtherScore = sc;
+            bestOther = candidate;
+          }
+        }
+
+        if (bestOther && bestOtherScore >= 0.72) {
+          lastProcessedTranscript = cleaned;
+          showVoiceCorrection(expected, bestOther, cleaned);
+        } else if (cleaned.length >= 3) {
+          lastProcessedTranscript = cleaned;
+          showVoiceCorrection(expected, null, cleaned);
+        }
+      }
+    }
+
+    function handleVoiceMatchSuccess(item, heardText) {
+      playSuccessChime();
+      document.getElementById("voice-correction-alert").classList.add("hidden");
+      voiceResults.push({ item, status: "correct", heard: heardText });
+      appendRevealedVoiceCard(item, "correct");
+      advanceVoiceIndex();
+    }
+
+    function showVoiceCorrection(expected, saidOther, heardText) {
+      voiceAwaitingCorrectionAction = true;
+      resetPhraseBuffer();
+      const alertBox = document.getElementById("voice-correction-alert");
+      const msgEl = document.getElementById("voice-correction-msg");
+      document.getElementById("voice-retry-num").textContent = expected.id;
+      document.getElementById("voice-reveal-num").textContent = expected.id;
+
+      if (saidOther) {
+        msgEl.textContent = `You said ${saidOther.translit} (#${saidOther.id}) — Expected #${expected.id} ${expected.translit} (${expected.arabic})`;
+      } else {
+        msgEl.textContent = `Heard "${heardText}" — Expected #${expected.id} ${expected.translit} (${expected.arabic}). Try saying "${expected.translit}" again!`;
+      }
+      alertBox.classList.remove("hidden");
+    }
+
+    function dismissVoiceCorrection() {
+      voiceAwaitingCorrectionAction = false;
+      resetPhraseBuffer();
+      document.getElementById("voice-correction-alert").classList.add("hidden");
+      document.getElementById("voice-live-transcript").textContent = "Listening — try again...";
+      setVoiceStatus("Listening — speak now...", "listening");
+    }
+
+    function voiceRevealAndAdvance() {
+      if (!voiceActive) return;
+      const expected = voiceQueue[voiceIdx];
+      if (!expected) return;
+
+      voiceAwaitingCorrectionAction = false;
+      resetPhraseBuffer();
+      document.getElementById("voice-correction-alert").classList.add("hidden");
+      const heard = document.getElementById("voice-live-transcript").textContent.replace(/^"|"$/g, "");
+      voiceResults.push({ item: expected, status: "missed", heard: heard || "Skipped / Revealed" });
+      appendRevealedVoiceCard(expected, "missed");
+      advanceVoiceIndex();
+    }
+
+    function speakVoiceExpected() {
+      const expected = voiceQueue[voiceIdx];
+      if (expected) speakArabicName(expected);
+    }
+
+    function submitTypedTransliteration() {
+      const input = document.getElementById("voice-type-fallback");
+      const val = (input.value || "").trim();
+      if (!val) return;
+      input.value = "";
+      if (!voiceActive) {
+        showToast("Press 'Start Voice Test' first to begin!");
+        return;
+      }
+      voiceAwaitingCorrectionAction = false;
+      document.getElementById("voice-live-transcript").textContent = `"${val}"`;
+      evaluateSpokenText(val, true);
+    }
+
+    function appendRevealedVoiceCard(item, status) {
+      const grid = document.getElementById("voice-revealed-grid");
+      const isOk = status === "correct";
+      const card = document.createElement("div");
+      card.className = `voice-card-pop rounded-2xl p-4 border-2 flex flex-col justify-between gap-2 ${
+        isOk
+          ? "bg-emerald-500/10 border-emerald-600/45"
+          : "bg-rose-500/10 border-rose-500/45"
+      }`;
+      card.innerHTML = `
+        <div class="flex items-center justify-between gap-2">
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${isOk ? "bg-emerald-700 text-white" : "bg-rose-600 text-white"}">
+            #${item.id} ${isOk ? "✓ Correct" : "✗ Corrected"}
+          </span>
+          <button onclick="speakArabicName(NAMES[${item.id - 1}])" class="theme-btn-outline p-1.5 rounded-lg" title="Listen">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            </svg>
+          </button>
+        </div>
+        <div class="text-center">
+          <div class="font-arabic text-3xl sm:text-4xl theme-primary-text" style="line-height: 1.8; padding-block: 0.15em;">${item.arabic}</div>
+          <div class="font-display text-xl font-bold theme-primary-text">${item.translit}</div>
+          <div class="text-xs font-semibold theme-accent-text">${item.meaning}</div>
+        </div>
+      `;
+      grid.prepend(card);
+    }
+
+    function advanceVoiceIndex() {
+      voiceIdx++;
+      if (voiceIdx >= voiceQueue.length) {
+        stopAndFinishVoiceTest();
+      } else {
+        updateVoiceLiveTargetUI();
+      }
+    }
+
+    function stopVoiceEngines() {
+      voiceActive = false;
+      voiceAwaitingCorrectionAction = false;
+      usingSpeechFallback = false;
+      voiceSessionId++;
+      vadQueue = [];
+      resetPhraseBuffer();
+
+      if (speechRec) {
+        try { speechRec.onend = null; speechRec.stop(); } catch (e) {}
+        speechRec = null;
+      }
+      if (vadProcessor) {
+        try { vadProcessor.disconnect(); vadProcessor.onaudioprocess = null; } catch (e) {}
+        vadProcessor = null;
+      }
+      if (micAudioCtx) {
+        try { micAudioCtx.close(); } catch (e) {}
+        micAudioCtx = null;
+      }
+      if (mediaStream) {
+        mediaStream.getTracks().forEach((t) => t.stop());
+        mediaStream = null;
+      }
+      if (vizRafId) {
+        cancelAnimationFrame(vizRafId);
+        vizRafId = null;
+      }
+      analyserNode = null;
+
+      document.querySelectorAll("#voice-visualizer .viz-bar").forEach((b) => { b.style.height = "6px"; });
+      setVoiceStatus("Ready", "idle");
+
+      document.getElementById("btn-voice-start").classList.remove("hidden");
+      document.getElementById("btn-voice-stop").classList.add("hidden");
+      document.getElementById("btn-voice-check-now").classList.add("hidden");
+      document.getElementById("btn-voice-skip").classList.add("hidden");
+    }
+
+    function stopAndFinishVoiceTest() {
+      if (fullSessionPcm.length > 0) {
+        const merged = concatInt16Arrays(fullSessionPcm);
+        if (merged.length > 0) {
+          const wavBlob = encodeWavFromInt16(merged, 16000);
+          recordedAudioUrl = URL.createObjectURL(wavBlob);
+          const player = document.getElementById("voice-audio-player");
+          const dl = document.getElementById("voice-download-link");
+          const box = document.getElementById("voice-playback-box");
+          if (player && dl && box) {
+            player.src = recordedAudioUrl;
+            dl.href = recordedAudioUrl;
+            box.classList.remove("hidden");
+          }
+        }
+      }
+
+      stopVoiceEngines();
+      document.getElementById("voice-live-stage").classList.add("hidden");
+
+      const total = voiceQueue.length || 1;
+      const correctCount = voiceResults.filter((r) => r.status === "correct").length;
+      const missedEntries = voiceResults.filter((r) => r.status === "missed");
+      const pct = Math.round((correctCount / total) * 100);
+
+      document.getElementById("voice-res-percent").textContent = `${pct}%`;
+      document.getElementById("voice-res-summary").textContent =
+        `You recited ${correctCount} out of ${voiceQueue.length} Names correctly (${missedEntries.length} corrected/skipped).`;
+
+      let heading = "Keep Practicing!";
+      if (pct === 100) heading = "Masha'Allah — Flawless Recitation!";
+      else if (pct >= 80) heading = "Wonderful Recitation!";
+      else if (pct >= 50) heading = "Good Progress!";
+      document.getElementById("voice-res-heading").textContent = heading;
+
+      const listEl = document.getElementById("voice-res-list");
+      listEl.innerHTML = voiceQueue.map((item) => {
+        const rec = voiceResults.find((r) => r.item.id === item.id);
+        const isOk = rec && rec.status === "correct";
+        return `
+          <div class="rounded-2xl p-3 border flex items-center justify-between gap-2 ${
+            isOk ? "bg-emerald-500/10 border-emerald-600/35" : "bg-rose-500/10 border-rose-500/35"
+          }">
+            <div class="min-w-0">
+              <div class="text-xs sm:text-sm font-bold ${isOk ? "text-emerald-900" : "text-rose-900"}">
+                ${isOk ? "✓" : "✗"} #${item.id} ${item.translit}
+              </div>
+              <div class="text-[11px] theme-text-muted truncate">${item.meaning}</div>
+            </div>
+            <span class="font-arabic text-2xl theme-primary-text shrink-0" style="line-height: 1.4; padding-block: 0;">${item.arabic}</span>
+          </div>
+        `;
+      }).join("");
+
+      const hasMissed = missedEntries.length > 0 || voiceResults.length < voiceQueue.length;
+      document.getElementById("btn-voice-add-missed").classList.toggle("hidden", !hasMissed);
+      document.getElementById("btn-voice-retry-missed").classList.toggle("hidden", !hasMissed);
+      document.getElementById("voice-results-panel").classList.remove("hidden");
+    }
+
+    function getVoiceMissedItems() {
+      const correctIds = new Set(voiceResults.filter((r) => r.status === "correct").map((r) => r.item.id));
+      return voiceQueue.filter((item) => !correctIds.has(item.id));
+    }
+
+    function addVoiceMissedToFlashcards() {
+      const missed = getVoiceMissedItems();
+      missed.forEach((item) => {
+        wrongSet.add(item.id);
+        masteredSet.delete(item.id);
+      });
+      saveProgress();
+      updateAllStats("wrong");
+      showToast(`Added ${missed.length} missed Names to your Flashcards Practice list!`);
+    }
+
+    function retryVoiceMissed() {
+      const missed = getVoiceMissedItems();
+      if (missed.length > 0) startVoiceTest(missed);
+    }
+
+    /* =====================================================================
+       INITIALIZATION ON PAGE LOAD
+       ===================================================================== */
+    function initApp() {
+      applyThemeDom(currentTheme);
+
+      const alreadyChosen = safeGetStorage(STORAGE_KEYS.themeChosen, "false") === "true";
+      const overlay = document.getElementById("theme-welcome-overlay");
+      if (alreadyChosen && overlay) {
+        overlay.classList.add("hidden-overlay");
+      }
+
+      setupFlashcardInteractions();
+      updatePracticeRangeBanner();
+      updateAllStats();
+      buildDeck();
+      renderCinemaSlide(false);
+
+      if (alreadyChosen && activeTab === "flashcards" && askRangeEachTime) {
+        setTimeout(() => openPracticeRangeModal(), 180);
+      }
+    }
+
+    window.addEventListener("DOMContentLoaded", initApp);
+  </script>
+</body>
+</html>
